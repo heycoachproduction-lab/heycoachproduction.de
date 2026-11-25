@@ -1193,6 +1193,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
                     <a href="index.html#trainer">Trainer</a>
                     <a href="blog.html">Blog</a>
                     <a href="https://app.heycoachproduction.de/communities/groups/hey-coach-community/home" target="_blank" rel="noopener">Community</a>
+                    <a href="https://app.heycoachproduction.de/">Login für Teilnehmer</a>
                     <a href="kontakt.html">Kontakt</a>
                 </nav>
                 <nav class="footer-col" aria-label="Rechtliches">
@@ -1309,6 +1310,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
   var ALL = { label: 'Alle Kurse', href: 'kurse.html' };
   var CTA = { label: 'Kurse entdecken', href: 'index.html#kurse' };
   var MAIL = 'heycoachproduction@gmail.com';
+  var LOGIN = { label: 'Login für Teilnehmer', href: 'https://app.heycoachproduction.de/' };   // 25.11: für alle, die schon gekauft haben
 
   var NAVY = '6,8,26';
   var CSS = [
@@ -1357,6 +1359,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
       'font-family:"Syne",sans-serif;font-weight:700;font-size:1rem;letter-spacing:.03em;text-decoration:none;box-shadow:0 10px 28px -8px rgba(184,124,26,.55);}',
     '.hcmm-cta:active,.hcmm-cta:hover{background:#D4A040;}',
     '.hcmm-mail{margin:16px 0 0;text-align:center;font-family:"Outfit",sans-serif;font-size:.82rem;color:rgba(255,255,255,.5);}',
+    '.hcmm-mail--2{margin-top:6px;}',
     '.hcmm-mail a{color:rgba(255,255,255,.75);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.25);}',
     'body.hcmm-lock{overflow:hidden !important;}',
 
@@ -1461,7 +1464,8 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
       html += '<a class="hcmm-link" href="' + l.href + '"' + (cur ? ' aria-current="page"' : '') + '>' + l.label + '</a>';
     });
     html += '</div><a class="hcmm-cta" href="' + CTA.href + '">' + CTA.label + '</a>';
-    html += '<p class="hcmm-mail">Fragen? <a href="mailto:' + MAIL + '">' + MAIL + '</a></p>';
+    html += '<p class="hcmm-mail">Schon gekauft? <a href="' + LOGIN.href + '">' + LOGIN.label + '</a></p>';
+    html += '<p class="hcmm-mail hcmm-mail--2">Fragen? <a href="mailto:' + MAIL + '">' + MAIL + '</a></p>';
     drawer.innerHTML = html;
 
     document.body.appendChild(burger);
