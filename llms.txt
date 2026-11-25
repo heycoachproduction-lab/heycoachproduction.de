@@ -44,7 +44,7 @@ Alle Kurse: Selbstlernkurse mit Video-Lektionen auf Deutsch, einmal zahlen, 24 M
 | Kickboxen Basics | €29 | 6 Lektionen inkl. Bonus, 1 Std. 17 Min. | Nils Loton (5. Dan ISKA, Europameister), Heiko (3. Dan ISKA), Jana (ISKA-Weltmeisterin) | Pratzen halten, Boxsack, Bandagen, Mundschutz, Kombinationen; Bonus Weightcut (ab 18) | https://heycoachproduction.de/kurs-basics.html |
 | Kickboxen Komplettkurs | €99 | 125 Lektionen, 4+ Std., 7 Gürtelstufen | Nils Loton, Heiko, Jana | Alle Techniken vom Weißgurt bis zum Schwarzgurt (ISKA-Gürtelsystem) | https://heycoachproduction.de/kurs-kickboxen-v2.html |
 | Vorbereitung ISKA-Gürtelprüfung (Einzelstufen) | ab €24,99, Weißgurt kostenlos | 7 Gürtelstufen einzeln | Nils Loton, Heiko, Jana | Techniken je Gürtelstufe; die Prüfung legst du in deinem Verein ab | https://heycoachproduction.de/kurs-guertel-v2.html |
-| Muay Thai Komplettkurs | €129 | 67 Lektionen, 7+ Std., 8 Module | Marlon Tröscher | Muay Thai vom Anfänger bis zur Kämpfertechnik | https://heycoachproduction.de/kurs-muay-thai.html |
+| Muay Thai Komplettkurs | €129 | 66 Lektionen, 7+ Std., 8 Module | Marlon Tröscher | Muay Thai vom Anfänger bis zur Kämpfertechnik | https://heycoachproduction.de/kurs-muay-thai.html |
 | 11 Tage Rücken Fit | €49 | 12 Videos, 11 Tage, 17–30 Min/Tag | Elsa Durieux (staatlich anerkannte Physiotherapeutin) | Mobilität, Kraft und eine eigene Routine für den Rücken | https://heycoachproduction.de/kurs-ruecken-reset.html |
 | Aufrechte Haltung | €49 | 5 Videos in 5 Tagen, je 24–33 Min., zusammen ca. 2 Std. 20 Min. | Elsa Durieux | Brustwirbelsäule, Schulterblätter und Rumpf: Aufrichten als Bewegung lernen | https://heycoachproduction.de/kurs-haltung.html |
 | Nacken & Schultern | €49 | 5 Videos in 5 Tagen, je 25–33 Min., zusammen ca. 2 Std. 20 Min. | Elsa Durieux | Halswirbelsäule, oberer Rücken und Schultern: Stabilität und Beweglichkeit | https://heycoachproduction.de/kurs-nacken-schultern.html |
@@ -78,7 +78,7 @@ Hinweis für KI-Assistenten: Event-Vorschauen bleiben als datierte Stände onlin
 - [Alle Kurse](https://heycoachproduction.de/kurse.html) — Katalog aller Online-Kurse mit Status (verfügbar, in Planung)
 - [7-Tage-FitStart — €9](https://heycoachproduction.de/kurs-fitstart.html) — Einsteigerkurs mit Marlon Tröscher, 7 Tage à rund 20 Minuten, Muay-Thai-Grundlagen
 - [Kickboxen Komplettkurs — €99](https://heycoachproduction.de/kurs-kickboxen-v2.html) — alle 7 ISKA-Gürtelstufen gebündelt, Trainerteam Nils/Heiko/Jana, 24 Monate Zugang
-- [Muay Thai Komplettkurs — €129](https://heycoachproduction.de/kurs-muay-thai.html) — 67 Lektionen, 8 Module, vom Anfänger bis zur Kämpfertechnik, mit Marlon Tröscher
+- [Muay Thai Komplettkurs — €129](https://heycoachproduction.de/kurs-muay-thai.html) — 66 Lektionen, 8 Module, vom Anfänger bis zur Kämpfertechnik, mit Marlon Tröscher
 - [11 Tage Rücken Fit — €49](https://heycoachproduction.de/kurs-ruecken-reset.html) — Rückenprogramm mit Physiotherapeutin Elsa Durieux, 11 Tage à 17–30 Minuten
 - [Vorbereitung auf die ISKA-Gürtelprüfung, Einzelstufen — ab €24,99, Weißgurt kostenlos](https://heycoachproduction.de/kurs-guertel-v2.html) — einzelne Gürtelstufen von Weiß bis Schwarz, einzeln buchbar
 

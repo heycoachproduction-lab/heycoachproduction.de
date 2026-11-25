@@ -23,7 +23,7 @@ Alle Kurse sind kaufbar, außer der Masterclass „Kämpfen wie Chris Wunn“: S
 | Kickboxen Basics | 29 € | 6 Lektionen inkl. Bonus, 1 Std. 17 Min. | Pratzen halten, Boxsack, Bandagen, Mundschutz, Kombinationen | Nils (5. Dan ISKA, Europameister), Heiko (3. Dan ISKA), Jana (ISKA-Weltmeisterin) |
 | Vorbereitung auf die ISKA-Gürtelprüfung (Einzelstufen) | ab 24,99 €, Weißgurt kostenlos | 7 Gürtelstufen einzeln | Techniken je Gürtelstufe; die Prüfung legst du in deinem Verein ab | Nils, Heiko, Jana |
 | Kickboxen Komplettkurs | 99 € | 125 Lektionen, 4+ Std., 7 Gürtelstufen | Weißgurt bis Schwarzgurt | Nils, Heiko, Jana |
-| Muay Thai Komplettkurs | 129 € | 67 Lektionen, 7+ Std., 8 Module | Muay Thai vom Anfänger bis zur Kämpfertechnik | Marlon Tröscher |
+| Muay Thai Komplettkurs | 129 € | 66 Lektionen, 7+ Std., 8 Module | Muay Thai vom Anfänger bis zur Kämpfertechnik | Marlon Tröscher |
 | Kämpfen wie Chris Wunn (Masterclass, bald verfügbar) | 99 € | 17 Videos, ca. 67 Min., 5 Module | Grundstellung, Deckung, Distanz, seine Top 5, Cardio, Warm-up und Recovery, mentale Vorbereitung; setzt Grundlagen voraus | Chris Wunn (Kickboxer im GLORY-Kader, Cheftrainer Golden Gloves 76 Bruchsal) |
 
 ### Physio-Training mit Elsa Durieux (staatlich anerkannte Physiotherapeutin)
