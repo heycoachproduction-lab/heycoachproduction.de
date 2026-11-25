@@ -908,6 +908,7 @@
 <style>/* 02.10 Desktop: keine Texte unter 12 px */@media(min-width:601px){html body .hc2-label,html body .hc2-vat,html body .hc2-badge,html body .hc-dur,html body .hc-badge,html body .about-slider figcaption span,html body .section-label,html body .trainer-card-tag,html body .award-text span,html body .footer-col h3,html body .hc-blogcard-cat,html body .hcs-k,html body .hc-lib-eyebrow{font-size:12px}}.hero .hero-eyebrow{color:rgba(255,255,255,.8);text-shadow:0 1px 14px rgba(0,0,0,.6)}</style>
 <style>/* 02.10 Tippziele ≥ 44 px (Handy) */@media(max-width:600px){.hc-row-link{min-height:44px;display:inline-flex;align-items:center}.faq-tab{min-height:44px}.trainers-nav{width:44px;height:44px}html body footer .footer-col a{padding-top:10px;padding-bottom:10px}html body .footer-legal a{padding-top:12px;padding-bottom:12px}.as-bar{padding:12px 0}.as-bars{top:0}}</style>
 <style data-hcmm-static>@media(max-width:860px){.nav-hamburger,#navHamburger,#hamburger{display:none!important}}</style>
+<style>/* 25.11 Kursfinder im Header: dezenter Outline-Button direkt vor dem goldenen Button, öffnet das Fenster aus assets/kursfinder.js */.nav-links a.nav-kf svg{display:none}@media(min-width:1024px){.nav-links a.nav-kf{display:inline-flex;align-items:center;gap:7px;padding:.55rem 1.05rem;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#fff;white-space:nowrap}.nav-links a.nav-kf:hover{box-shadow:inset 0 0 0 1px #D9A94E;color:#fff}.nav-links a.nav-kf svg{display:block;width:15px;height:15px;flex:none;color:#D9A94E}ul.nav-links a.nav-kf{line-height:1.28}}</style>
 </head>
     <body data-hcmm-nospacer><!--email_off-->
         <!-- ============================================================
@@ -925,6 +926,7 @@
                     <a href="#bewertungen">Bewertungen</a>
                     <a href="#partner">Partner werden</a>
                     <a href="#faq">FAQ</a>
+                    <a href="kurse.html?kursfinder=1" class="nav-kf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Kursfinder</a>
                     <a href="kurse.html" class="nav-cta">Kurse</a>
                 </div>
                 <button class="nav-hamburger" id="navHamburger" aria-label="Men&uuml;">
@@ -2174,7 +2176,7 @@ Wir sind dein Partner für die Vermarktung deines Wissens. Du bringst dein Wisse
 
   });
   </script>
-        <script src="cookie-banner.js?v=20261002s" defer></script>
+        <script src="cookie-banner.js?v=20261002s" defer></script><script src="assets/kursfinder.js?v=20261125" defer></script>
         <!--hcmm:start--><script>
 /* ============================================================
    Hey Coach — Unified mobile navigation (self-contained)
@@ -2200,6 +2202,7 @@ Wir sind dein Partner für die Vermarktung deines Wissens. Du bringst dein Wisse
     { label: 'Über uns',      href: 'ueber-uns.html' },
     { label: 'Bewertungen',   href: 'index.html#bewertungen' },
     { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
     { label: 'FAQ',           href: 'index.html#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)

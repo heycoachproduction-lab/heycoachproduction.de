@@ -562,7 +562,8 @@
 </script>
 <style>/* 02.10 iPhone-Statusleiste: Inhalt unter dem fixierten Header */@media(max-width:860px){.hcmm-safe-spacer{display:block;height:env(safe-area-inset-top,0px)}}@media(min-width:861px){.hcmm-safe-spacer{display:none}}</style>
 <style data-hcmm-static>@media(max-width:860px){.nav-hamburger,#navHamburger,#hamburger{display:none!important}}</style>
-<style>/* 25.11 Kursfinder (3 Fragen, Stil wie Filter-Chips und hc2-Karten) */.kf{padding-top:clamp(40px,4vw,60px);scroll-margin-top:150px}.kf[hidden],.kf [hidden],.kc-finder-link[hidden]{display:none!important}.kf-box{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,3.2vw,52px);align-items:start;padding:clamp(20px,2.6vw,34px);border:1px solid var(--hc2-line);border-radius:16px;background:rgba(255,255,255,.02)}.kf-form{display:flex;flex-direction:column;gap:26px;margin:0}.kf-q{border:0;margin:0;padding:0;min-width:0}.kf-q legend{padding:0;margin:0 0 12px;font-weight:600;font-size:17px;line-height:1.35;color:#fff}.kf-step{display:block;margin-bottom:6px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hc2-gold-hi)}.kf-opts{display:flex;flex-wrap:wrap;gap:8px}.kf-opt{position:relative;display:inline-flex}.kf-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.kf-opt span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--hc2-line);background:#0D1226;font:600 14px/1.2 'Outfit',sans-serif;color:var(--hc2-t2);transition:color .2s,border-color .2s,background .2s}.kf-opt:hover span{color:#fff;border-color:rgba(255,255,255,.22)}.kf-opt input:checked+span{color:#fff;background:var(--hc2-gold);border-color:var(--hc2-gold)}.kf-opt input:focus-visible+span{outline:2px solid var(--hc2-gold-hi);outline-offset:3px}.kf-wait{margin:0;padding:22px 24px;border:1px dashed rgba(255,255,255,.12);border-radius:12px;font-size:14px;line-height:1.6;color:var(--hc2-t3)}.kf-result-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(20px,1.8vw,24px);line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;color:#fff}.kf-why{margin:0 0 20px;font-size:14px;line-height:1.65;color:var(--hc2-t2);max-width:640px}.kf-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.kf .kf-cards .hc2-card{width:auto;max-width:none}.kf .kf-cards .hc2-go{display:none}.kf-tag{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hc2-t3)}.kf-pick:first-child .kf-tag{color:var(--hc2-gold-hi)}.kf-more{margin:20px 0 0;font-size:14px;line-height:1.6;color:var(--hc2-t2)}.kf-more a,.kf-fallback{color:var(--hc2-gold-hi);font-weight:600}.kf-more a:hover{color:#fff}.kf-note{margin:12px 0 0;font-size:13px;line-height:1.6;color:var(--hc2-t3)}.kf-reset{margin-top:20px;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--hc2-line);background:transparent;font:600 14px/1 'Outfit',sans-serif;color:var(--hc2-t2);cursor:pointer;transition:color .2s,border-color .2s}.kf-reset:hover{color:#fff;border-color:rgba(255,255,255,.22)}.kf-reset:focus-visible{outline:2px solid var(--hc2-gold-hi);outline-offset:3px}.kf-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.kc-finder-link{font-size:14px;font-weight:600;color:var(--hc2-gold-hi)}.kc-finder-link:hover{color:#fff}@media(max-width:1100px){.kf-box{grid-template-columns:1fr}}@media(max-width:600px){.kf-box{padding:18px}.kf-cards{grid-template-columns:1fr;gap:28px}.kf-q legend{font-size:16px}}</style>
+<style>/* 25.11 Link «Zum Kursfinder» unter «Alle Kurse» (öffnet das Fenster aus assets/kursfinder.js) */.kc-finder-link{font-size:14px;font-weight:600;color:var(--hc2-gold-hi)}.kc-finder-link:hover{color:#fff}</style>
+<style>/* 25.11 Kursfinder im Header: dezenter Outline-Button direkt vor dem goldenen Button, öffnet das Fenster aus assets/kursfinder.js */.nav-links a.nav-kf svg{display:none}@media(min-width:1024px){.nav-links a.nav-kf{display:inline-flex;align-items:center;gap:7px;padding:.55rem 1.05rem;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#fff;white-space:nowrap}.nav-links a.nav-kf:hover{box-shadow:inset 0 0 0 1px #D9A94E;color:#fff}.nav-links a.nav-kf svg{display:block;width:15px;height:15px;flex:none;color:#D9A94E}ul.nav-links a.nav-kf{line-height:1.28}}@media(min-width:861px) and (max-width:999px){html body .nav-links{gap:18px}}</style>
 </head>
     <body><!--email_off--><div class="hcmm-safe-spacer" aria-hidden="true"></div>
         <!-- ============================================================
@@ -579,6 +580,7 @@
                     <a href="index.html#bewertungen">Bewertungen</a>
                     <a href="index.html#partner">Partner werden</a>
                     <a href="index.html#faq">FAQ</a>
+                    <a href="kurse.html?kursfinder=1" class="nav-kf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Kursfinder</a>
                     <a href="index.html#kurse" class="nav-cta">Kurs starten</a>
                 </div>
                 <button class="nav-hamburger" id="navHamburger" aria-label="Men&uuml;">
@@ -593,7 +595,7 @@
                 <div class="kc-wrap kc-top">
                     <h1>Alle <em>Kurse</em></h1>
                     <p class="kc-sub">16 Kurse + Paket verfügbar · einmal zahlen, 24&nbsp;Monate Zugang</p>
-                    <a class="kc-finder-link" href="#kursfinder" hidden>Unsicher, welcher Kurs passt? Zum Kursfinder ›</a>
+                    <a class="kc-finder-link" href="kurse.html?kursfinder=1" aria-haspopup="dialog">Unsicher, welcher Kurs passt? Zum Kursfinder ›</a>
                 </div>
             </header>
             <div class="kc-bar"><div class="kc-wrap kc-chips" role="toolbar" aria-label="Kurse filtern"><button class="kc-chip" type="button" data-filter="all" aria-pressed="true">Alle <i>25</i></button><button class="kc-chip" type="button" data-filter="live" aria-pressed="false">Jetzt verfügbar <i>17</i></button><button class="kc-chip" type="button" data-filter="kickboxen" aria-pressed="false">Kickboxen <i>9</i></button><button class="kc-chip" type="button" data-filter="muaythai" aria-pressed="false">Muay Thai <i>2</i></button><button class="kc-chip" type="button" data-filter="physio" aria-pressed="false">Physio-Training <i>6</i></button><button class="kc-chip" type="button" data-filter="fighter" aria-pressed="false">Top-Kämpfer <i>1</i></button><button class="kc-chip" type="button" data-filter="soon" aria-pressed="false">Bald verfügbar <i>8</i></button></div></div>
@@ -632,185 +634,7 @@
                 <div class="kc-sec-head"><div><h2>In Planung</h2><p>Diese Richtungen bereiten wir vor, buchen kannst du sie noch nicht (Stand: November 2026).</p></div></div>
                 <ul class="hc2-plan kc-plan"><li class="hc2-ptile"><b>MMA</b><small>Grundlagen · Striking · Ringen</small></li><li class="hc2-ptile"><b>Brazilian Jiu-Jitsu</b><small>Anfänger bis Fortgeschrittene</small></li><li class="hc2-ptile"><b>Kickboxen · Disziplinen</b><small>Semi-, Leicht-, Vollkontakt · K-1</small></li><li class="hc2-ptile"><b>Stile &amp; Seminare</b><small>Karate · Kung Fu · Krav Maga</small></li><li class="hc2-ptile"><b>Trainingslehre &amp; Leistung</b><small>Methodik · Ernährung · Regeneration</small></li><li class="hc2-ptile"><b>Ringrichter &amp; Regelwerk</b><small>Regeln · Ringrichter I &amp; II</small></li><li class="hc2-ptile"><b>Für Gyms</b><small>Marketing · Mitgliedergewinnung</small></li><li class="hc2-ptile"><b>Spezial</b><small>Kinder · Frauen-Selbstverteidigung · Mentale Stärke</small></li></ul>
             </section>
-            <!-- 25.11 Kursfinder: 3 Fragen → Vorschlag aus den Karten oben. Läuft nur im Browser, speichert nichts. -->
-            <section class="kf" id="kursfinder" aria-labelledby="kf-h" hidden>
-                <div class="kc-sec-head"><div><h2 id="kf-h">Kursfinder</h2><p>Unsicher, welcher Kurs passt? Drei kurze Fragen, dann schlagen wir dir einen Einstieg vor. Ohne Anmeldung, es wird nichts gespeichert.</p></div></div>
-                <div class="kf-box">
-                    <form class="kf-form" id="kf-form" novalidate>
-                        <fieldset class="kf-q">
-                            <legend><span class="kf-step">Frage 1</span>Was möchtest du?</legend>
-                            <div class="kf-opts">
-                                <label class="kf-opt"><input type="radio" name="ziel" value="kampf"><span>Kampfsport lernen</span></label>
-                                <label class="kf-opt"><input type="radio" name="ziel" value="fit"><span>Fit werden</span></label>
-                                <label class="kf-opt"><input type="radio" name="ziel" value="physio"><span>Rücken &amp; Beweglichkeit</span></label>
-                            </div>
-                        </fieldset>
-                        <fieldset class="kf-q">
-                            <legend><span class="kf-step">Frage 2</span>Wie viel Erfahrung hast du?</legend>
-                            <div class="kf-opts">
-                                <label class="kf-opt"><input type="radio" name="erfahrung" value="neu"><span>Einsteiger</span></label>
-                                <label class="kf-opt"><input type="radio" name="erfahrung" value="erf"><span>Etwas Erfahrung</span></label>
-                            </div>
-                        </fieldset>
-                        <fieldset class="kf-q" id="kf-q-stil" hidden>
-                            <legend><span class="kf-step">Frage 3</span>Welcher Stil reizt dich?</legend>
-                            <div class="kf-opts">
-                                <label class="kf-opt"><input type="radio" name="stil" value="kick"><span>Kickboxen</span></label>
-                                <label class="kf-opt"><input type="radio" name="stil" value="muay"><span>Muay Thai</span></label>
-                                <label class="kf-opt"><input type="radio" name="stil" value="egal"><span>Weiß ich noch nicht</span></label>
-                            </div>
-                        </fieldset>
-                    </form>
-                    <div class="kf-out">
-                        <p class="kf-wait" id="kf-wait">Beantworte die Fragen – hier erscheint dann unser Vorschlag.</p>
-                        <div class="kf-result" id="kf-result" hidden>
-                            <h3 class="kf-result-h">Unser Vorschlag für dich</h3>
-                            <p class="kf-why" id="kf-why"></p>
-                            <div class="kf-cards" id="kf-cards"></div>
-                            <p class="kf-more" id="kf-more" hidden></p>
-                            <p class="kf-note" id="kf-note" hidden>Die Kurse sind Bewegungsprogramme für zu Hause und ersetzen keine Physiotherapie oder ärztliche Behandlung.</p>
-                            <button type="button" class="kf-reset" id="kf-reset">Nochmal von vorn</button>
-                        </div>
-                        <p class="kf-sr" id="kf-live" aria-live="polite"></p>
-                    </div>
-                </div>
-            </section>
-            <script>
-/* Kursfinder (25.11): Vorschlag = Kopie der passenden Karte aus dem Katalog, Link mit ?src=kursfinder
-   (die Kursseite reicht das als utm_campaign=kursfinder an den Checkout weiter). Keine Cookies, kein Storage, kein Versand. */
-(function () {
-  var sec = document.getElementById('kursfinder');
-  var form = document.getElementById('kf-form');
-  if (!sec || !form) return;
-  var NB = ' ';
-  var CARDS = {
-    kick: 'kurs-kickboxen-v2.html', basics: 'kurs-basics.html', muay: 'kurs-muay-thai.html', fitstart: 'kurs-fitstart.html',
-    ruecken: 'kurs-ruecken-reset.html', huefte: 'kurs-huefte-beweglichkeit.html', paket: 'kurs-physio-paket.html',
-    weiss: 'kurs-guertel-v2.html#belts'
-  };
-  var LESETIPP = { pre: 'Lesetipp: ', text: 'Muay Thai vs. Kickboxen', href: 'blog-muay-thai-vs-kickboxen.html', post: ' – die Unterschiede im Überblick.' };
-  var R = {
-    'kampf.kick.neu': { why: 'Der Kickboxen Komplettkurs beginnt beim Weißgurt und geht Stufe für Stufe bis zum Schwarzgurt. Pratzen halten, Boxsack und Bandagen erklärt dir Kickboxen Basics.',
-      cards: ['kick', 'basics'], more: { pre: 'Erst mal reinschauen? Den ', text: 'Weißgurt', href: CARDS.weiss, post: ' gibt es kostenlos.', src: true } },
-    'kampf.kick.erf': { why: 'Der Komplettkurs enthält alle 7 Gürtelstufen vom Weißgurt bis zum Schwarzgurt, also auch die Techniken der höheren Stufen. Für Partnerarbeit, Boxsack und Bandagen gibt es Kickboxen Basics.',
-      cards: ['kick', 'basics'], more: { pre: 'Du bereitest dich auf eine bestimmte Prüfung vor? Jede ', text: 'Gürtelstufe', href: 'kurs-guertel-v2.html', post: ' gibt es auch einzeln ab 24,99' + NB + '€.', src: true } },
-    'kampf.muay.neu': { why: 'Marlons Komplettkurs beginnt in Modul 1 bei null: Haltung, Footwork, Grundlagen. Wenn du erst reinschnuppern willst, nimm den 7-Tage-FitStart mit rund 20 Minuten am Tag.',
-      cards: ['muay', 'fitstart'] },
-    'kampf.muay.erf': { why: 'Im Muay Thai Komplettkurs wählst du die Module, die zu deinem Stand passen. Workouts zum Mitmachen sind dabei.',
-      cards: ['muay'] },
-    'kampf.egal.neu': { why: 'Du kannst beide Stile günstig ausprobieren: den 7-Tage-FitStart mit Muay-Thai-Trainer Marlon und den kostenlosen Weißgurt aus dem Kickboxen.',
-      cards: ['fitstart', 'weiss'], more: LESETIPP },
-    'kampf.egal.erf': { why: 'Beide Komplettkurse enthalten Technik und Workouts zum Mitmachen. Was die zwei Stile unterscheidet, liest du im Lesetipp unten.',
-      cards: ['kick', 'muay'], more: LESETIPP },
-    'fit.neu': { why: 'Der 7-Tage-FitStart ist der kürzeste Einstieg: 7 Videos, rund 20 Minuten am Tag, ohne Geräte. Danach kannst du im Muay Thai Komplettkurs weitermachen, er baut auf dem FitStart auf.',
-      cards: ['fitstart', 'muay'] },
-    'fit.erf': { why: 'Beide Komplettkurse enthalten Workouts zum Mitmachen. Du trainierst Technik und Ausdauer zusammen, in deinem Tempo.',
-      cards: ['muay', 'kick'] },
-    'physio.neu': { why: '11 Tage Rücken Fit ist ein festes Programm mit 17–30 Minuten pro Tag. Geht es dir eher um Beweglichkeit, schau dir Hüfte & Beweglichkeit an.',
-      cards: ['ruecken', 'huefte'], note: true },
-    'physio.erf': { why: 'Im Physio-Paket bekommst du alle 5 Kurse mit Elsa – Rücken, Haltung, Nacken & Schultern, Hüfte und Knie – für 149' + NB + '€ statt 245' + NB + '€ einzeln. Elsa zeigt dir leichtere und schwierigere Varianten.',
-      cards: ['paket', 'ruecken'], note: true }
-  };
-
-  var $ = function (id) { return document.getElementById(id); };
-  var qStil = $('kf-q-stil'), wait = $('kf-wait'), res = $('kf-result'), why = $('kf-why'), box = $('kf-cards'),
-      more = $('kf-more'), note = $('kf-note'), live = $('kf-live');
-
-  function withSrc(href) {
-    var h = href.split('#');
-    return h[0] + (h[0].indexOf('?') > -1 ? '&' : '?') + 'src=kursfinder' + (h[1] ? '#' + h[1] : '');
-  }
-  function sourceCard(key) {
-    var file = CARDS[key].split('#')[0];
-    var list = document.querySelectorAll('#alle-kurse .kc-grid a.hc2-card[href="' + file + '"]');
-    for (var i = 0; i < list.length; i++) {
-      var n = list[i].querySelector('.hc2-name');
-      if (key !== 'weiss' || (n && n.textContent.trim() === 'Weißgurt')) return list[i];
-    }
-    return null;
-  }
-  function card(key, first) {
-    var wrap = document.createElement('div');
-    wrap.className = 'kf-pick';
-    var tag = document.createElement('span');
-    tag.className = 'kf-tag';
-    tag.textContent = first ? 'Unser Vorschlag' : 'Oder';
-    wrap.appendChild(tag);
-    var src = sourceCard(key), c;
-    if (src) {
-      c = src.cloneNode(true);
-      c.classList.remove('kc-card', 'is-filtered');
-      c.removeAttribute('data-dir'); c.removeAttribute('data-status');
-      var img = c.querySelector('img');
-      if (img) { img.removeAttribute('fetchpriority'); img.setAttribute('loading', 'lazy'); }
-    } else {                                   // Fallback, falls sich der Katalog ändert
-      c = document.createElement('a');
-      c.className = 'kf-fallback';
-      c.textContent = 'Zum Kurs ›';
-    }
-    c.setAttribute('href', withSrc(CARDS[key]));
-    wrap.appendChild(c);
-    var name = c.querySelector ? c.querySelector('.hc2-name') : null;
-    return { el: wrap, name: name ? name.textContent.trim() : '' };
-  }
-  function val(name) {
-    var el = form.querySelector('input[name="' + name + '"]:checked');
-    return el ? el.value : '';
-  }
-  var wasDone = false;
-  function update() {
-    var ziel = val('ziel'), erf = val('erfahrung');
-    var kampf = ziel === 'kampf';
-    qStil.hidden = !kampf;
-    if (!kampf) form.querySelectorAll('input[name="stil"]').forEach(function (i) { i.checked = false; });
-    var stil = val('stil');
-    var key = ziel && erf && (!kampf || stil) ? (kampf ? 'kampf.' + stil + '.' + erf : ziel + '.' + erf) : '';
-    var r = R[key];
-    if (!r) {
-      res.hidden = true; wait.hidden = false; live.textContent = ''; wasDone = false;
-      return;
-    }
-    why.textContent = r.why;
-    box.textContent = '';
-    var names = [];
-    r.cards.forEach(function (k, i) { var c = card(k, i === 0); box.appendChild(c.el); if (c.name) names.push(c.name); });
-    box.classList.toggle('kf-cards--one', r.cards.length === 1);
-    more.textContent = '';
-    more.hidden = !r.more;
-    if (r.more) {
-      var a = document.createElement('a');
-      a.href = r.more.src ? withSrc(r.more.href) : r.more.href;
-      a.textContent = r.more.text;
-      more.appendChild(document.createTextNode(r.more.pre));
-      more.appendChild(a);
-      more.appendChild(document.createTextNode(r.more.post));
-    }
-    note.hidden = !r.note;
-    wait.hidden = true; res.hidden = false;
-    live.textContent = 'Unser Vorschlag: ' + names.join(', oder ') + '.';
-    if (!wasDone && window.innerWidth < 1100) {
-      var top = res.getBoundingClientRect().top;
-      if (top > window.innerHeight - 120) {
-        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        window.scrollBy({ top: top - 140, behavior: reduce ? 'auto' : 'smooth' });
-      }
-    }
-    wasDone = true;
-  }
-  form.addEventListener('change', update);
-  form.addEventListener('submit', function (e) { e.preventDefault(); });
-  $('kf-reset').addEventListener('click', function () {
-    form.reset(); update();
-    var first = form.querySelector('input[name="ziel"]');
-    if (first) first.focus();
-  });
-  sec.hidden = false;
-  var link = document.querySelector('.kc-finder-link');
-  if (link) link.hidden = false;
-  update();
-})();
-            </script>
-           <section class="kc-faq" id="fragen" aria-labelledby="kc-faq-h"><div class="kc-sec-head"><div><h2 id="kc-faq-h">Welcher Kurs passt zu mir?</h2><p>Die häufigsten Fragen vor dem Kauf.</p></div></div><div class="kc-faq-list"><details><summary>Welcher Kurs passt zu mir als Anfänger?</summary><p>Für Kickboxen startest du mit dem Kickboxen Komplettkurs (99&nbsp;€, 125 Lektionen, alle 7 Gürtelstufen) – er beginnt beim Weißgurt. Für Pratzen, Boxsack, Bandagen und erste Kombinationen gibt es Kickboxen Basics (29&nbsp;€, 6 Lektionen). Für Muay Thai gibt es den Muay Thai Komplettkurs mit Marlon (129&nbsp;€, 8 Module). Zum Reinschnuppern eignet sich der 7-Tage-FitStart für 9&nbsp;€. Alle Preise inkl. 19 % MwSt. Noch unsicher? Im <a href="#kursfinder" style="color:var(--hc2-gold-hi)">Kursfinder</a> beantwortest du drei kurze Fragen und bekommst einen Vorschlag.</p></details><details><summary>Komplettkurs oder einzelne Gürtelstufen?</summary><p>Jede Gürtelstufe gibt es als eigenen Vorbereitungskurs ab 24,99&nbsp;€, der Weißgurt ist kostenlos. Die Prüfung selbst legst du in deinem Verein ab. Wenn du alle 7 Stufen möchtest, ist der Kickboxen Komplettkurs für 99&nbsp;€ die günstigere Option.</p></details><details><summary>Für wen sind die Kurse geeignet?</summary><p>Unsere Kurse sind für alle Levels geeignet – vom absoluten Anfänger bis zum Fortgeschrittenen. Jeder Kurs beginnt mit den Grundlagen und baut systematisch auf. Ausnahme: Die Masterclass „Kämpfen wie Chris Wunn“ setzt Grundlagen voraus.</p></details><details><summary>Wie lange habe ich Zugang? Gibt es ein Abo?</summary><p>Kein Abo: Du zahlst einmal und hast 24 Monate lang vollen Zugang zu deinem Kurs. Der Zugang wird direkt nach dem Kauf freigeschaltet.</p></details><details><summary>Kann ich die neuen Kurse schon kaufen?</summary><p>Ja. Die neuen Physio-Kurse mit Elsa (Aufrechte Haltung, Nacken &amp; Schultern, Hüfte &amp; Beweglichkeit, Starke Knie), das Physio-Paket und Kickboxen Basics sind verfügbar, genau wie „11 Tage Rücken Fit“ mit Elsa. Du zahlst einmal und hast 24&nbsp;Monate Zugang. Die Masterclass „Kämpfen wie Chris Wunn“ ist bald verfügbar.</p></details><details><summary>Was ist im Physio-Paket enthalten?</summary><p>Alle 5 Kurse mit Physiotherapeutin Elsa Durieux: 11 Tage Rücken Fit (12 Videos), Aufrechte Haltung (5), Nacken &amp; Schultern (5), Hüfte &amp; Beweglichkeit (4) und Starke Knie (5), zusammen 31 Videos. Einzeln kosten die fünf Kurse zusammen 245&nbsp;€, im Paket 149&nbsp;€ inkl. 19&nbsp;% MwSt. Die Kurse sind Bewegungsprogramme für zu Hause und ersetzen keine Physiotherapie.</p></details><details><summary>Bekomme ich individuelles Feedback zu meiner Technik?</summary><p>Nein. Unsere Kurse sind Selbstlernangebote: Du lernst mit vorproduzierten Videolektionen in deinem eigenen Tempo. Eine persönliche Korrektur deiner Technik durch unsere Trainer ist nicht Bestandteil der Kurse. In der Community tauschst du dich mit anderen Teilnehmern aus.</p></details></div></section>
+           <section class="kc-faq" id="fragen" aria-labelledby="kc-faq-h"><div class="kc-sec-head"><div><h2 id="kc-faq-h">Welcher Kurs passt zu mir?</h2><p>Die häufigsten Fragen vor dem Kauf.</p></div></div><div class="kc-faq-list"><details><summary>Welcher Kurs passt zu mir als Anfänger?</summary><p>Für Kickboxen startest du mit dem Kickboxen Komplettkurs (99&nbsp;€, 125 Lektionen, alle 7 Gürtelstufen) – er beginnt beim Weißgurt. Für Pratzen, Boxsack, Bandagen und erste Kombinationen gibt es Kickboxen Basics (29&nbsp;€, 6 Lektionen). Für Muay Thai gibt es den Muay Thai Komplettkurs mit Marlon (129&nbsp;€, 8 Module). Zum Reinschnuppern eignet sich der 7-Tage-FitStart für 9&nbsp;€. Alle Preise inkl. 19 % MwSt. Noch unsicher? Im <a href="kurse.html?kursfinder=1" aria-haspopup="dialog" style="color:var(--hc2-gold-hi)">Kursfinder</a> beantwortest du drei kurze Fragen und bekommst einen Vorschlag.</p></details><details><summary>Komplettkurs oder einzelne Gürtelstufen?</summary><p>Jede Gürtelstufe gibt es als eigenen Vorbereitungskurs ab 24,99&nbsp;€, der Weißgurt ist kostenlos. Die Prüfung selbst legst du in deinem Verein ab. Wenn du alle 7 Stufen möchtest, ist der Kickboxen Komplettkurs für 99&nbsp;€ die günstigere Option.</p></details><details><summary>Für wen sind die Kurse geeignet?</summary><p>Unsere Kurse sind für alle Levels geeignet – vom absoluten Anfänger bis zum Fortgeschrittenen. Jeder Kurs beginnt mit den Grundlagen und baut systematisch auf. Ausnahme: Die Masterclass „Kämpfen wie Chris Wunn“ setzt Grundlagen voraus.</p></details><details><summary>Wie lange habe ich Zugang? Gibt es ein Abo?</summary><p>Kein Abo: Du zahlst einmal und hast 24 Monate lang vollen Zugang zu deinem Kurs. Der Zugang wird direkt nach dem Kauf freigeschaltet.</p></details><details><summary>Kann ich die neuen Kurse schon kaufen?</summary><p>Ja. Die neuen Physio-Kurse mit Elsa (Aufrechte Haltung, Nacken &amp; Schultern, Hüfte &amp; Beweglichkeit, Starke Knie), das Physio-Paket und Kickboxen Basics sind verfügbar, genau wie „11 Tage Rücken Fit“ mit Elsa. Du zahlst einmal und hast 24&nbsp;Monate Zugang. Die Masterclass „Kämpfen wie Chris Wunn“ ist bald verfügbar.</p></details><details><summary>Was ist im Physio-Paket enthalten?</summary><p>Alle 5 Kurse mit Physiotherapeutin Elsa Durieux: 11 Tage Rücken Fit (12 Videos), Aufrechte Haltung (5), Nacken &amp; Schultern (5), Hüfte &amp; Beweglichkeit (4) und Starke Knie (5), zusammen 31 Videos. Einzeln kosten die fünf Kurse zusammen 245&nbsp;€, im Paket 149&nbsp;€ inkl. 19&nbsp;% MwSt. Die Kurse sind Bewegungsprogramme für zu Hause und ersetzen keine Physiotherapie.</p></details><details><summary>Bekomme ich individuelles Feedback zu meiner Technik?</summary><p>Nein. Unsere Kurse sind Selbstlernangebote: Du lernst mit vorproduzierten Videolektionen in deinem eigenen Tempo. Eine persönliche Korrektur deiner Technik durch unsere Trainer ist nicht Bestandteil der Kurse. In der Community tauschst du dich mit anderen Teilnehmern aus.</p></details></div></section>
   <p class="kc-foot">Alle Preise inkl. 19 % MwSt. · Einmalzahlung · 24&nbsp;Monate Zugang ab Kaufdatum · Richtungen „In Planung“ sind noch nicht buchbar.</p>
             </div>
         </main>
@@ -1097,7 +921,7 @@
 
   });
   </script>
-        <script src="cookie-banner.js?v=20261002s" defer></script>
+        <script src="cookie-banner.js?v=20261002s" defer></script><script src="assets/kursfinder.js?v=20261125" defer></script>
         <!--hcmm:start--><script>
 /* ============================================================
    Hey Coach — Unified mobile navigation (self-contained)
@@ -1123,6 +947,7 @@
     { label: 'Über uns',      href: 'ueber-uns.html' },
     { label: 'Bewertungen',   href: 'index.html#bewertungen' },
     { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
     { label: 'FAQ',           href: 'index.html#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)

@@ -708,6 +708,7 @@ table.stack td{display:grid;grid-template-columns:minmax(6.5rem,38%) 1fr;gap:.75
 table.stack td::before{content:attr(data-label);color:var(--text-muted);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;line-height:1.5;padding-top:.15rem}
 }
 </style>
+<style>/* 25.11 Kursfinder im Header: dezenter Outline-Button direkt vor dem goldenen Button, öffnet das Fenster aus assets/kursfinder.js */.nav-links a.nav-kf svg{display:none}@media(min-width:1024px){.nav-links a.nav-kf{display:inline-flex;align-items:center;gap:7px;padding:.55rem 1.05rem;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#fff;white-space:nowrap}.nav-links a.nav-kf:hover{box-shadow:inset 0 0 0 1px #D9A94E;color:#fff}.nav-links a.nav-kf svg{display:block;width:15px;height:15px;flex:none;color:#D9A94E}ul.nav-links a.nav-kf{line-height:1.28}}@media(min-width:861px) and (max-width:999px){html body .nav-links{gap:18px}}</style>
 </head>
 <body><!--email_off--><div class="hcmm-safe-spacer" aria-hidden="true"></div>
 
@@ -725,6 +726,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
                 <li><a href="index.html#bewertungen">Bewertungen</a></li>
                 <li><a href="index.html#partner">Partner werden</a></li>
                 <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="kurse.html?kursfinder=1" class="nav-kf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Kursfinder</a></li>
                 <li><a href="index.html#kurse" class="nav-cta">Kurs starten</a></li>
             </ul>
             <button class="nav-hamburger" id="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
@@ -1651,7 +1653,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
     </script>
 
     <!-- DSGVO Cookie-Banner -->
-    <script src="cookie-banner.js?v=20261002s" defer></script>
+    <script src="cookie-banner.js?v=20261002s" defer></script><script src="assets/kursfinder.js?v=20261125" defer></script>
     <!--hcmm:start--><script>
 /* ============================================================
    Hey Coach — Unified mobile navigation (self-contained)
@@ -1677,6 +1679,7 @@ table.stack td::before{content:attr(data-label);color:var(--text-muted);font-siz
     { label: 'Über uns',      href: 'ueber-uns.html' },
     { label: 'Bewertungen',   href: 'index.html#bewertungen' },
     { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
     { label: 'FAQ',           href: 'index.html#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)

@@ -22,6 +22,7 @@
     { label: 'Über uns',      href: 'ueber-uns.html' },
     { label: 'Bewertungen',   href: 'index.html#bewertungen' },
     { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
     { label: 'FAQ',           href: 'index.html#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)
