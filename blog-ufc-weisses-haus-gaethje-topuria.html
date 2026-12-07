@@ -58,6 +58,7 @@
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://heycoachproduction.de/#organization",
     "name": "Hey Coach Production GmbH",
     "logo": {
       "@type": "ImageObject",
@@ -455,17 +456,17 @@
     <!-- NAV -->
     <nav class="nav" id="nav">
         <div class="container">
-            <a href="index.html" class="nav-logo"><img src="images/logo-white.svg" alt="Hey Coach Production" decoding="async"></a>
+            <a href="/" class="nav-logo"><img src="images/logo-white.svg" alt="Hey Coach Production" decoding="async"></a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#kurse">Kurse</a></li>
-                <li><a href="index.html#trainer">Trainer</a></li>
+                <li><a href="/#kurse">Kurse</a></li>
+                <li><a href="/#trainer">Trainer</a></li>
                 <li><a href="blog.html" class="active">Blog</a></li>
-                <li><a href="index.html#ueber-uns">&Uuml;ber uns</a></li>
-                <li><a href="index.html#bewertungen">Bewertungen</a></li>
-                <li><a href="index.html#partner">Partner werden</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="/#ueber-uns">&Uuml;ber uns</a></li>
+                <li><a href="/#bewertungen">Bewertungen</a></li>
+                <li><a href="/#partner">Partner werden</a></li>
+                <li><a href="/#faq">FAQ</a></li>
                 <li><a href="kurse.html?kursfinder=1" class="nav-kf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Kursfinder</a></li>
-                <li><a href="index.html#kurse" class="nav-cta">Kurs starten</a></li>
+                <li><a href="/#kurse" class="nav-cta">Kurs starten</a></li>
             </ul>
             <button class="nav-hamburger" id="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
         </div>
@@ -474,7 +475,7 @@
     <!-- HEADER -->
     <header class="article-header">
         <div class="container--prose">
-            <div class="breadcrumb-trail"><a href="index.html">Start</a><span class="sep">&rsaquo;</span><a href="blog.html">Blog</a><span class="sep">&rsaquo;</span>UFC im Weißen Haus: Ergebnisse</div>
+            <div class="breadcrumb-trail"><a href="/">Start</a><span class="sep">&rsaquo;</span><a href="blog.html">Blog</a><span class="sep">&rsaquo;</span>UFC im Weißen Haus: Ergebnisse</div>
             <div class="article-meta-top">
                 <span>UFC · Event-Recap</span><span class="dot"></span>
                 <span class="read-time">9 Min Lesezeit</span><span class="dot"></span>
@@ -668,6 +669,7 @@
 <p>Die ehrliche Klammer: Das sind Profis auf der größten Bühne, die es für diesen Sport bisher gab. Die Prinzipien dahinter — Körperarbeit, Gelassenheit, Druck, Schutz — lernst du als Anfänger in Freiburg trotzdem von Grund auf.</p>
 
 <p>Du willst diese Grundlagen selbst auf die Pratze bringen statt nur zuzuschauen? Dann fang sauber an: Im <a href="kurs-kickboxen-v2.html">Kickboxen-Komplettkurs</a> baust du Schlagdistanz, Timing und Druck von Null auf — und wenn dich das Knie- und Clinch-Spiel reizt, ist der <a href="kurs-muay-thai.html">Muay-Thai-Komplettkurs</a> der nächste Schritt.</p>
+        <p><strong>Hintergrund:</strong> <a href="blog-gewichtsklassen-kampfsport.html">Gewichtsklassen im Überblick</a></p>
         <div class="article-divider">&middot; &middot; &middot;</div>
     </div></article>
 
@@ -785,7 +787,7 @@
                 <nav class="footer-col" aria-label="Unternehmen">
                     <h3>Unternehmen</h3>
                     <a href="ueber-uns.html">Über uns</a>
-                    <a href="index.html#trainer">Trainer</a>
+                    <a href="/#trainer">Trainer</a>
                     <a href="blog.html">Blog</a>
                     <a href="https://app.heycoachproduction.de/communities/groups/hey-coach-community/home" target="_blank" rel="noopener">Community</a>
                     <a href="https://app.heycoachproduction.de/">Login für Teilnehmer</a>
@@ -871,13 +873,13 @@
 
   // Same link set as the desktop homepage nav, absolute so it works from any page.
   var LINKS = [
-    { label: 'Trainer',       href: 'index.html#trainer' },
+    { label: 'Trainer',       href: '/#trainer' },
     { label: 'Blog',          href: 'blog.html' },
     { label: 'Über uns',      href: 'ueber-uns.html' },
-    { label: 'Bewertungen',   href: 'index.html#bewertungen' },
-    { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Bewertungen',   href: '/#bewertungen' },
+    { label: 'Partner werden',href: '/#partner' },
     { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
-    { label: 'FAQ',           href: 'index.html#faq' }
+    { label: 'FAQ',           href: '/#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)
   var COURSES = [
@@ -889,7 +891,7 @@
     { label: '7-Tage-FitStart',        sub: 'der Einstieg',        href: 'kurs-fitstart.html' }
   ];
   var ALL = { label: 'Alle Kurse', href: 'kurse.html' };
-  var CTA = { label: 'Kurse entdecken', href: 'index.html#kurse' };
+  var CTA = { label: 'Kurse entdecken', href: '/#kurse' };
   var MAIL = 'heycoachproduction@gmail.com';
   var LOGIN = { label: 'Login für Teilnehmer', href: 'https://app.heycoachproduction.de/' };   // 25.11: für alle, die schon gekauft haben
 
