@@ -312,6 +312,11 @@
 <style>/* 02.10 Desktop: keine Texte unter 12 px */@media(min-width:601px){html body .module-num,html body .wk-tag,html body .hero-stat-label,html body .course-tag,html body .course-badge,html body .cert-sign-role,html body .cert-title,html body .lek-num,html body .award-badge,html body .t-stat-label,html body .trust-item{font-size:12px}html body .belt-price small{font-size:12px!important}html body .belt-buy-btn{font-size:13px}}</style>
 <style>/* 02.10 iPhone-Statusleiste: Inhalt unter dem fixierten Header */@media(max-width:860px){.hcmm-safe-spacer{display:block;height:env(safe-area-inset-top,0px)}}@media(min-width:861px){.hcmm-safe-spacer{display:none}}</style>
 <style data-hcmm-static>@media(max-width:860px){.nav-hamburger,#navHamburger,#hamburger{display:none!important}}</style>
+<style>/* Push 1 (03.12): H1 = Name + Regalie, Regalie optisch wie zuvor die hero-role-Zeile */
+.hero-name{margin-bottom:24px}
+.hero-name .hero-cred{display:block;margin-top:16px;font-family:'Outfit',sans-serif;font-size:16px;font-weight:500;letter-spacing:0;line-height:1.5;color:var(--accent-hover);text-transform:none}
+.hero-name .hero-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
 </head>
 <body><!--email_off--><div class="hcmm-safe-spacer" aria-hidden="true"></div>
 
@@ -335,8 +340,7 @@
   <div class="hero-panel">
     <div class="hero-panel-inner">
       <div class="hero-label"><span></span>K1 &middot; Kickboxen</div>
-      <h1 class="hero-name">Mohsen</h1>
-      <p class="hero-role">K-1-Weltmeister (ISKA) &middot; 1.&nbsp;Dan Schwarzgurt &middot; Hauptberuflicher Trainer</p>
+      <h1 class="hero-name">Mohsen<span class="hero-cred"><span class="hero-sep"> &ndash; </span>K-1-Weltmeister (ISKA) &middot; 1.&nbsp;Dan Schwarzgurt &middot; Hauptberuflicher Trainer</span></h1>
       <div class="hero-divider"></div>
       <p class="hero-bio">
         Mohsen ist K-1-Weltmeister der ISKA und trainiert hauptberuflich bei ExitAsia. Seine Spezialit&auml;t: explosive Kombinationen und Wettkampftaktik. Als aktiver K&auml;mpfer bringt er direkte Wettkampferfahrung in jedes Training.

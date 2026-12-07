@@ -226,6 +226,11 @@ button.lek-info { font-family: inherit; cursor: pointer; display: inline-flex; a
 <style>/* 02.10 Desktop: keine Texte unter 12 px */@media(min-width:601px){html body .module-num,html body .wk-tag,html body .hero-stat-label,html body .course-tag,html body .course-badge,html body .cert-sign-role,html body .cert-title,html body .lek-num,html body .award-badge,html body .t-stat-label,html body .trust-item{font-size:12px}html body .belt-price small{font-size:12px!important}html body .belt-buy-btn{font-size:13px}}</style>
 <style>/* 02.10 iPhone-Statusleiste: Inhalt unter dem fixierten Header */@media(max-width:860px){.hcmm-safe-spacer{display:block;height:env(safe-area-inset-top,0px)}}@media(min-width:861px){.hcmm-safe-spacer{display:none}}</style>
 <style data-hcmm-static>@media(max-width:860px){.nav-hamburger,#navHamburger,#hamburger{display:none!important}}</style>
+<style>/* Push 1 (03.12): H1 mit Zusatz, Zusatz optisch als Unterzeile */
+.hero h1 .h1-sub{display:block;margin-top:14px;font-family:'Outfit',sans-serif;font-size:18px;font-weight:500;letter-spacing:0;line-height:1.4;color:var(--text2)}
+.hero h1 .h1-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:375px){.hero h1 .h1-sub{font-size:16px}}
+</style>
 </head>
     <body><!--email_off--><div class="hcmm-safe-spacer" aria-hidden="true"></div>
         <!-- ═══════════════════════════════════════
@@ -254,7 +259,7 @@ button.lek-info { font-family: inherit; cursor: pointer; display: inline-flex; a
                         <span></span>
                         Kickboxen &middot;&nbsp;Einstieg
                     </div>
-                    <h1 style="text-align:left;">Kickboxen <br><em>Basics</em></h1>
+                    <h1 style="text-align:left;">Kickboxen <br><em>Basics</em><span class="h1-sub"><span class="h1-sep">: </span>Der Starter-Kurs f&uuml;r Anf&auml;nger zu Hause</span></h1>
                     <div class="hero-divider"></div>
                     <p class="hero-with">Mit Nils (5.&nbsp;Dan ISKA, Europameister), Heiko (3.&nbsp;Dan) &amp; Jana (ISKA-Weltmeisterin)</p>
                     <p class="hero-sub">Pratzen halten, Boxsack, Bandagen, Mundschutz, Kombinationen aufbauen: die Dinge, die im Gruppentraining nebenbei laufen und die dir trotzdem jede Einheit erschweren, wenn du sie nicht kannst.</p>
