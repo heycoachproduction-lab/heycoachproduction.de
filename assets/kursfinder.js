@@ -20,9 +20,10 @@
     basics:   { href: 'kurs-basics.html', img: 'assets/img/covers/basics-720.webp', name: 'Kickboxen Basics', label: 'Einstieg · mit Nils, Heiko & Jana', price: '29' },
     muay:     { href: 'kurs-muay-thai.html', img: 'assets/img/covers/muay-thai-komplettkurs-720.webp', name: 'Muay Thai Komplettkurs', label: 'Komplettkurs · mit Marlon Tröscher', price: '129' },
     fitstart: { href: 'kurs-fitstart.html', img: 'assets/img/covers/fitstart-720.webp', name: '7-Tage-FitStart', label: 'Mini-Kurs · mit Marlon Tröscher', price: '9' },
-    ruecken:  { href: 'kurs-ruecken-reset.html', img: 'assets/img/new/elsa-ruecken-card-720.webp', name: '11' + NB + 'Tage Rücken Fit', label: '11-Tage-Programm · mit Elsa', price: '49' },
-    huefte:   { href: 'kurs-huefte-beweglichkeit.html', img: 'assets/img/new/elsa-huefte-card-720.webp', name: 'Hüfte & Beweglichkeit', label: 'Physio · Hüfte · mit Elsa', price: '49' },
-    paket:    { href: 'kurs-physio-paket.html', img: 'assets/img/new/elsa-portrait-card-720.webp', name: 'Physio-Paket mit Elsa', label: 'Paket · alle 5 Kurse · mit Elsa', price: '149', go: 'Zum Paket' },
+    ruecken:  { href: 'kurs-ruecken-reset.html', img: 'assets/img/new/elsa-ruecken-card-dunkel-2026-12-07-720.webp', name: '11' + NB + 'Tage Rücken Fit', label: '11-Tage-Programm · mit Elsa', price: '49' },
+    huefte:   { href: 'kurs-huefte-beweglichkeit.html', img: 'assets/img/new/elsa-huefte-card-dunkel-2026-12-07-720.webp', name: 'Hüfte & Beweglichkeit', label: 'Physio · Hüfte · mit Elsa', price: '49' },
+    paket:    { href: 'kurs-physio-paket.html', img: 'assets/img/new/elsa-paket-card-dunkel-2026-12-07-720.webp', name: 'Physio-Paket mit Elsa', label: 'Paket · alle 5 Kurse · mit Elsa', price: '149', go: 'Zum Paket' },
+    chris:    { href: 'kurs-kaempfen-wie-chris-wunn.html', img: 'assets/img/new/chris-portrait-card-720.webp', name: 'Kämpfen wie Chris Wunn', label: 'Masterclass · Kickboxen · mit Chris Wunn', price: '99' },
     weiss:    { href: 'kurs-guertel-v2.html#belts', img: 'assets/img/covers/weissgurt-720.webp', name: 'Weißgurt', label: 'Gürtelstufe 1/7 · mit Nils, Heiko & Jana', price: '' }
   };
 
@@ -36,8 +37,8 @@
   var R = {
     'kampf.kick.neu': { why: 'Der Kickboxen Komplettkurs beginnt beim Weißgurt und geht Stufe für Stufe bis zum Schwarzgurt. Pratzen halten, Boxsack und Bandagen erklärt dir Kickboxen Basics.',
       cards: ['kick', 'basics'], more: { pre: 'Erst mal reinschauen? Den ', text: 'Weißgurt', href: C.weiss.href, post: ' gibt es kostenlos.', src: true } },
-    'kampf.kick.erf': { why: 'Der Komplettkurs enthält alle 7 Gürtelstufen vom Weißgurt bis zum Schwarzgurt, also auch die Techniken der höheren Stufen. Für Partnerarbeit, Boxsack und Bandagen gibt es Kickboxen Basics.',
-      cards: ['kick', 'basics'], more: { pre: 'Du bereitest dich auf eine bestimmte Prüfung vor? Jede ', text: 'Gürtelstufe', href: 'kurs-guertel-v2.html', post: ' gibt es auch einzeln ab 24,99' + NB + '€.', src: true } },
+    'kampf.kick.erf': { why: 'Der Komplettkurs enthält alle 7 Gürtelstufen vom Weißgurt bis zum Schwarzgurt, also auch die Techniken der höheren Stufen. Sitzen deine Grundlagen, zeigt dir GLORY-Kämpfer Chris Wunn in seiner Masterclass Distanz, Deckung und Konter.',
+      cards: ['kick', 'chris'], more: { pre: 'Du bereitest dich auf eine bestimmte Prüfung vor? Jede ', text: 'Gürtelstufe', href: 'kurs-guertel-v2.html', post: ' gibt es auch einzeln ab 24,99' + NB + '€.', src: true } },
     'kampf.muay.neu': { why: 'Marlons Komplettkurs beginnt in Modul 1 bei null: Haltung, Footwork, Grundlagen. Wenn du erst reinschnuppern willst, nimm den 7-Tage-FitStart mit rund 20 Minuten am Tag.',
       cards: ['muay', 'fitstart'] },
     'kampf.muay.erf': { why: 'Im Muay Thai Komplettkurs wählst du die Module, die zu deinem Stand passen. Workouts zum Mitmachen sind dabei.',

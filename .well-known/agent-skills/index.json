@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Hilft bei der Auswahl des passenden Hey-Coach-Online-Kurses (Kampfsport und Physio-Training) inkl. Preis, Inhalt, Trainer und Erscheinungsstatus.",
       "url": "/.well-known/agent-skills/kursauswahl/SKILL.md",
-      "digest": "sha256:584ee31a3095cf099c35eabbfd67b25b1448a4db15cd6c871f106b338aac488c"
+      "digest": "sha256:9f9406fa9b44dc68aa75585fd6a0365350b49f359eb4060febeb43068a2c7ecb"
     }
   ]
 }
