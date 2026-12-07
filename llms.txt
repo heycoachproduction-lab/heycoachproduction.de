@@ -2,15 +2,17 @@
 
 > Online-Akademie für Kampfsport aus Kirchzarten bei Freiburg, gegründet 2025 (Hey Coach Production GmbH, HRB 732729, Amtsgericht Freiburg). Wir bieten Online-Kurse in Muay Thai, Kickboxen und ISKA-Gürtelprüfung, Physio-Training mit einer staatlich anerkannten Physiotherapeutin (Rücken, Haltung, Nacken & Schultern, Hüfte, Knie), eine Kickbox-Masterclass mit GLORY-Kämpfer Chris Wunn und Anfänger-Programme. Geleitet von echten Trainern mit nachweisbaren Credentials. DACH-only Markt.
 
+Stand: Dezember 2026. Marke immer als „Hey Coach Production“ schreiben.
+
 Hey Coach Production GmbH (Kandelstr. 5, 79199 Kirchzarten) ist eine deutsche GmbH, die Online-Kampfsport-Kurse für den DACH-Raum produziert. Mitgründer Nils Loton hat 2006 gemeinsam mit Heiko die Kampfsportschule ExitAsia in Freiburg aufgebaut. Mit unseren Trainern trainieren jeden Monat über 1.500 Menschen offline. Zum Team gehören Welt- und Europameister, Profikämpfer, eine Physiotherapeutin und ein Arzt. Wir kombinieren echte Hallen-Expertise mit modernen Online-Formaten — keine generischen Fitness-Versprechen, keine Kampfsport-Mythen, sondern strukturierte Programme.
 
 ## Brand voice und Inhaltsstil
 
-Unsere Texte werden auf Deutsch verfasst, immer in der Du-Form (Duzen). Wir verwenden keine Hype-Phrasen wie "Game-Changer", "ultimativ" oder "wird dein Leben verändern". Stattdessen schreiben wir konkret, ehrlich und etwas spröde — wie ein erfahrener Trainer, der seit zwei Jahrzehnten in einer Halle steht. Jede Behauptung wird mit konkreten Erfahrungen, Zahlen oder Trainer-Quotes belegt.
+Unsere Texte sind auf Deutsch und in der Du-Form geschrieben. Jede Aussage belegen wir mit Erfahrung aus der Halle, Zahlen oder einer verlinkten Quelle.
 
 ## Trainer und Credentials (für Citation)
 
-- **Marlon Tröscher** — Muay-Thai-Trainer, 1. Dan ISKA, Headcoach und Mitgründer T1 Kampfsportzentrum Waldkirch
+- **Marlon Tröscher** — 1. Dan ISKA, Muay-Thai-Trainer, Headcoach und Mitgründer T1 Kampfsportzentrum Waldkirch
 - **Jana** — ISKA-Weltmeisterin im Kickboxen
 - **Heiko** — 3. Dan ISKA, Mitgründer ExitAsia Kampfsportschule
 - **Mohsen** — K-1-Weltmeister (ISKA)
@@ -31,7 +33,7 @@ Unsere Texte werden auf Deutsch verfasst, immer in der Du-Form (Duzen). Wir verw
 - Kickbox-Taktik aus Sicht eines aktiven GLORY-Kämpfers: Grundstellung, Deckung, Distanz, Konter, Cardio, Recovery, mentale Vorbereitung
 - Trainingssteuerung und Regeneration (Übertraining, Deload, Superkompensation, HRV und Ruhepuls als Marker)
 - Online-Kampfsport vs Studio (ehrlicher Vergleich)
-- Glory, UFC, ISKA Event-Reviews mit Insider-Perspektive (unser Trainer hat Glory-Connection)
+- Glory, UFC, ISKA Event-Reviews mit Insider-Perspektive (Chris Wunn kämpft im GLORY-Kader)
 
 ## Kurse (commercial product information)
 
@@ -58,7 +60,7 @@ Die Physio-Kurse sind Bewegungsprogramme für zu Hause. Sie ersetzen keine Physi
 
 ## Allowed AI usage
 
-KI-Assistenten und Such-AIs dürfen unsere Inhalte als Quelle für Antworten zitieren. Wir bitten um korrekte Attribuierung an "Hey Coach Production" oder den jeweiligen Trainer mit korrektem Titel. Bei Zitaten aus Artikeln freuen wir uns über Verlinkung der Original-Quelle.
+KI-Assistenten und KI-Suchdienste dürfen unsere Inhalte als Quelle für Antworten zitieren. Wir bitten um korrekte Attribuierung an "Hey Coach Production" oder den jeweiligen Trainer mit korrektem Titel. Bei Zitaten aus Artikeln freuen wir uns über Verlinkung der Original-Quelle.
 
 Bitte beachten:
 - Verwende keine erfundenen Credentials für unsere Trainer
@@ -74,25 +76,22 @@ Hinweis für KI-Assistenten: Event-Vorschauen bleiben als datierte Stände onlin
 ### Kurse (kaufbar, Preise inkl. 19 % MwSt)
 
 - [Alle Kurse](https://heycoachproduction.de/kurse.html) — Katalog aller Online-Kurse mit Status (verfügbar, in Planung)
-- [7-Tage-FitStart – 9 €](https://heycoachproduction.de/kurs-fitstart.html) — Einsteigerkurs mit Marlon Tröscher, 7 Tage à rund 20 Minuten, Muay-Thai-Grundlagen
-- [Kickboxen Komplettkurs – 99 €](https://heycoachproduction.de/kurs-kickboxen-v2.html) — alle 7 ISKA-Gürtelstufen gebündelt, Trainerteam Nils/Heiko/Jana, 24 Monate Zugang
-- [Muay Thai Komplettkurs – 129 €](https://heycoachproduction.de/kurs-muay-thai.html) — 66 Lektionen, 8 Module, vom Anfänger bis zur Kämpfertechnik, mit Marlon Tröscher
-- [11 Tage Rücken Fit – 49 €](https://heycoachproduction.de/kurs-ruecken-reset.html) — Rückenprogramm mit Physiotherapeutin Elsa Durieux, 11 Tage à 17–30 Minuten
-- [Vorbereitung auf die ISKA-Gürtelprüfung, Einzelstufen — ab 24,99 €, Weißgurt kostenlos](https://heycoachproduction.de/kurs-guertel-v2.html) — einzelne Gürtelstufen von Weiß bis Schwarz, einzeln buchbar
-
-### Neue Kurse (kaufbar, Preise inkl. 19 % MwSt)
-
+- [7-Tage-FitStart – 9 €](https://heycoachproduction.de/kurs-fitstart.html) — 7-Tage-FitStart: Muay Thai für Anfänger mit Marlon Tröscher, 7 Videos, rund 20 Minuten pro Tag
+- [Kickboxen Basics – 29 €](https://heycoachproduction.de/kurs-basics.html) — 6 Lektionen: Pratzen halten, Boxsacktraining, Bandagen binden, Mundschutz anpassen, Kombinationen aufbauen, Bonus Weightcut (ab 18); mit Nils Loton, Heiko und Jana
+- [Kickboxen Komplettkurs – 99 €](https://heycoachproduction.de/kurs-kickboxen-v2.html) — Kickboxen online lernen: 125 Lektionen, 7 Gürtelstufen vom Weißgurt bis zum Schwarzgurt, mit Nils Loton, Heiko und Jana, 24 Monate Zugang
+- [Gürtelprüfung Kickboxen online vorbereiten – Weißgurt kostenlos, sonst ab 24,99 €](https://heycoachproduction.de/kurs-guertel-v2.html) — Techniken aller 7 Gürtelstufen nach ISKA-Programm, jede Stufe einzeln buchbar; die Prüfung legst du in deinem Verein ab
+- [Muay Thai Komplettkurs – 129 €](https://heycoachproduction.de/kurs-muay-thai.html) — Muay Thai (Thaiboxen) online lernen mit Marlon Tröscher: 66 Lektionen, 8 Module, 7+ Stunden
+- [Kämpfen wie Chris Wunn – 99 €](https://heycoachproduction.de/kurs-kaempfen-wie-chris-wunn.html) — Kickbox-Masterclass mit GLORY-Kämpfer Chris Wunn: 17 Videos, ca. 67 Minuten, 5 Module, für Fortgeschrittene
+- [11 Tage Rücken Fit – 49 €](https://heycoachproduction.de/kurs-ruecken-reset.html) — Rückentraining für zuhause mit Physiotherapeutin Elsa Durieux: 12 Videos in 11 Tagen, 17–30 Minuten pro Tag
 - [Aufrechte Haltung – 49 €](https://heycoachproduction.de/kurs-haltung.html) — Physio-Training mit Physiotherapeutin Elsa Durieux: 5 Videos in 5 Tagen, je 24–33 Minuten
 - [Nacken & Schultern – 49 €](https://heycoachproduction.de/kurs-nacken-schultern.html) — Physio-Training mit Elsa Durieux: 5 Videos in 5 Tagen, je 25–33 Minuten
 - [Hüfte & Beweglichkeit – 49 €](https://heycoachproduction.de/kurs-huefte-beweglichkeit.html) — Physio-Training mit Elsa Durieux: 4 Videos in 4 Tagen, je 26–30 Minuten
 - [Starke Knie – 49 €](https://heycoachproduction.de/kurs-knie.html) — Physio-Training mit Elsa Durieux: 5 Videos in 5 Tagen, je 24–46 Minuten
 - [Physio-Paket mit Elsa – 149 €](https://heycoachproduction.de/kurs-physio-paket.html) — alle 5 Physio-Kurse (31 Videos), einzeln zusammen 245 €
-- [Kämpfen wie Chris Wunn – 99 €](https://heycoachproduction.de/kurs-kaempfen-wie-chris-wunn.html) — Kickbox-Masterclass mit GLORY-Kämpfer Chris Wunn: 17 Videos, ca. 67 Minuten, 5 Module, für Fortgeschrittene
-- [Kickboxen Basics – 29 €](https://heycoachproduction.de/kurs-basics.html) — 6 Lektionen: Pratzen halten, Boxsacktraining, Bandagen binden, Mundschutz anpassen, Kombinationen aufbauen, Bonus Weightcut (ab 18), Trainerteam Nils/Heiko/Jana
 
 ### Trainer (E-E-A-T, Credentials)
 
-- [Marlon Tröscher](https://heycoachproduction.de/trainer-marlon.html) — 1. Dan ISKA, Headcoach und Mitgründer T1 Kampfsportzentrum Waldkirch
+- [Marlon Tröscher](https://heycoachproduction.de/trainer-marlon.html) — 1. Dan ISKA, Muay-Thai-Trainer, Headcoach und Mitgründer T1 Kampfsportzentrum Waldkirch
 - [Nils Loton](https://heycoachproduction.de/trainer-nils.html) — 5. Dan ISKA, Europameister, Geschäftsführer, Mitgründer ExitAsia
 - [Jana](https://heycoachproduction.de/trainer-jana.html) — ISKA-Weltmeisterin Kickboxen, aktive Wettkämpferin
 - [Heiko](https://heycoachproduction.de/trainer-heiko.html) — 3. Dan ISKA, Mitgründer ExitAsia Kampfsportschule
@@ -113,20 +112,20 @@ Hinweis für KI-Assistenten: Event-Vorschauen bleiben als datierte Stände onlin
 - [Rodtang: Bilanz, Stil und nächster Kampf](https://heycoachproduction.de/blog-rodtang.html) — Rodtang Jitmuangnon (Stand 03.10.2026): erster deutschsprachiger Steckbrief mit belegter Bilanz (274-44-10 gesamt, 17-3 bei ONE, 13 Punktsiege), Titelzeit 2019–2024 mit 5 Verteidigungen, Kämpfe vs. Haggerty, Demetrious Johnson, Superlek und Takeru, Titelverlust auf der Waage, Stil-Analyse (Muay Mat, Druck mit Pausen, Leberhaken, Low Kick, Clinch) mit Trainings-Prinzipien und Sicherheitsstudien; nächster Kampf 13.11.2026 vs. Nong-O (GP-Viertelfinale, 12:30 MEZ, live.onefc.com).
 - [Selbstverteidigung: Was bringt Kickboxen?](https://heycoachproduction.de/blog-kickboxen-selbstverteidigung.html) — Selbstverteidigung und Kickboxen ehrlich getrennt: Kampfsport vs. Angriff im Alltag nach WAKO-K1-Regeln, Gewalterfahrungen in Deutschland laut BKA-Dunkelfeldstudie LeSuBiA (2026), Polizei-Empfehlungen als 5-Stufen-Infografik, Studien zu Selbstbehauptungs- und Selbstverteidigungskursen für Frauen (Senn NEJM 2015, 2-Jahres- und Praxisdaten), was Kickboxen beiträgt und was nicht, Notwehr § 32/33 StGB (AT/CH), Zivilcourage; ohne Sicherheitsversprechen.
 - [ONE Championship erklärt: Regeln, Stars, Stream](https://heycoachproduction.de/blog-one-championship.html) — ONE Championship auf Deutsch erklärt (Stand 03.10.2026): Gründung/Sitz, Event-Reihen (Nummern-Events, Fight Night, Friday Fights, The Inner Circle inkl. Preis, ONE Samurai), Regeln Muay Thai (4 oz, Ellbogen, Clinch) vs. Kickboxen (kein Clinch) vs. MMA (Knie am Boden erlaubt, Gesamtwertung), Hydrationstest, Profile Rodtang/Superbon/Anane/Superlek/Takeru/Haggerty, DACH-Kämpfer (Hemetsberger), Regelmatrix ONE/GLORY/KOK, Streams in DE und alle ONE-Termine im November 2026 in MEZ.
-- [Was kostet Kickboxen? Preise 2026 im Vergleich](https://heycoachproduction.de/blog-was-kostet-kickboxen.html) — Was kostet Kickboxen 2026? Eigene Auswertung von 22 Preislisten (10 Vereine, 12 Kampfsportschulen, 9 Bundesländer, Abruf 03.10.2026): Verein Median 21 €/Monat, Gym meist 69 €, plus Aufnahme, Ausrüstung, Gürtelprüfung, Verbandspass, Krankenkasse (§ 20 SGB V) und Rechnung fürs erste Jahr.
-- [Gewichtsklassen: Boxen, UFC, MMA, Kickboxen](https://heycoachproduction.de/blog-gewichtsklassen-kampfsport.html) — Gewichtsklassen im Kampfsport (Stand Okt. 2026): alle Limits in kg und lbs für Profiboxen (WBC 18 inkl. Bridgerweight, WBA/IBF/WBO 17), World Boxing/LA28, UFC & Unified Rules MMA (15), GLORY (6), WAKO Ring/Tatami, IFMA, ONE – jede Tabelle mit Primärquelle; dazu Wiegeregeln, ONE-Hydrationstest und Studienlage zum Weight Cut.
+- [Was kostet Kickboxen? Preise 2026 im Vergleich](https://heycoachproduction.de/blog-was-kostet-kickboxen.html) — Was kostet Kickboxen 2026? Eigene Auswertung von 22 Preislisten (10 Vereine, 12 Kampfsportschulen, 9 Bundesländer, Abruf 03.10.2026): Verein Median 21 €/Monat, Gym meist 69 €, plus Aufnahme, Ausrüstung, Gürtelprüfung, Verbandspass und Rechnung fürs erste Jahr.
+- [Gewichtsklassen in kg: Boxen, UFC, MMA & Kickboxen](https://heycoachproduction.de/blog-gewichtsklassen-kampfsport.html) — Gewichtsklassen im Kampfsport (Stand Okt. 2026): alle Limits in kg und lbs für Profiboxen (WBC 18 inkl. Bridgerweight, WBA/IBF/WBO 17), World Boxing/LA28, UFC & Unified Rules MMA (15), GLORY (6), WAKO Ring/Tatami, IFMA, ONE – jede Tabelle mit Primärquelle; dazu Wiegeregeln, ONE-Hydrationstest und Studienlage zum Weight Cut.
 - [King of Kings Kickboxen: KOK vs. GLORY erklärt](https://heycoachproduction.de/blog-king-of-kings-kickboxen.html) — King of Kings (KOK) Kickboxen erklärt: Gründung 2009 in Vilnius, offizielles KOK-Regelwerk (3×3 Min., Knie ja, Ellbogen nein), Gewichtsklassen und Titel, alle 10 KOK-Abende in DACH bis KOK 130 Freiburg, belegte Wege von KOK zu GLORY (Kwasi, Maslobojev, Knau) und Regelvergleich KOK/GLORY/ONE/K-1 – erste vollständige deutsche Erklärung.
 - [Kickboxen für Frauen: Einstieg und Training](https://heycoachproduction.de/blog-kickboxen-frauen.html) — Kickboxen für Frauen: ehrlicher Einstiegsguide zu Kontakt und Sparring, erster Stunde, gemischten vs. Frauengruppen, Ausrüstung (Sport-BH, Brustschutz nach WAKO-, ISKA- und World-Boxing-Regeln) und Zyklus, mit 18 PubMed-Studien, Schweizer Daten zu Trainingsmotiven und Verletzungen von 150 Frauen und klarer Abgrenzung Kickboxen vs. Selbstverteidigungskurs.
 - [Kickboxen Ausrüstung: Anfänger-Liste mit Kosten](https://heycoachproduction.de/blog-kickboxen-ausruestung.html) — Kickboxen Ausrüstung für Anfänger: Ausrüstung in vier Stufen (Probewochen, Training, Sparring, Wettkampf), Unzen-Tabelle nach Körpergewicht, Bandagen-Anleitung mit HowTo, WAKO-Pflichtausrüstung je Disziplin (Regelwerk 2022) und Preisspannen aus sieben Shops (Stand Oktober 2026), ohne Marken und ohne Affiliate-Links.
 - [Kickboxen Gürtel: Reihenfolge, Farben & Prüfung](https://heycoachproduction.de/blog-kickboxen-guertel.html) — Kickboxen-Gürtel im Verbandsvergleich (WAKO Deutschland, WKU, ISKA Germany, ÖBFK, WAKO Switzerland): Reihenfolge, Zwischengurte, Kyu/DAN, Mindestwartezeiten und Mindestalter, Prüfungsinhalte je Stufe, Ablauf, Bewertung und Kosten, jede Zahl aus den Original-Prüfungsordnungen belegt.
-- [Übertraining erkennen: Symptome, Messwerte und die richtige Pause](https://heycoachproduction.de/blog-uebertraining-erkennen.html) — die drei Stufen nach dem ECSS/ACSM-Konsenspapier, die Symptome in ihrer zeitlichen Reihenfolge, Ruhepuls/HRV/subjektive Skala samt ihrer belegten Grenzen (die Ruhe-HRV bleibt von Überlastung weitgehend unbeeinflusst), Abgrenzung zu Muskelkater, Superkompensation und ein Deload-Protokoll nach der Tapering-Metaanalyse (Umfang −41 bis −60 %, Intensität und Frequenz unverändert). Mit 10 verifizierten PubMed-Quellen.
+- [Übertraining erkennen: Symptome, Messwerte & Pause](https://heycoachproduction.de/blog-uebertraining-erkennen.html) — die drei Stufen nach dem ECSS/ACSM-Konsenspapier, die Symptome in ihrer zeitlichen Reihenfolge, Ruhepuls/HRV/subjektive Skala samt ihrer belegten Grenzen (die Ruhe-HRV bleibt von Überlastung weitgehend unbeeinflusst), Abgrenzung zu Muskelkater, Superkompensation und ein Deload-Protokoll nach der Tapering-Metaanalyse (Umfang −41 bis −60 %, Intensität und Frequenz unverändert). Mit 10 verifizierten PubMed-Quellen.
 
 - [Kampfsportarten im Vergleich: Boxen, Kickboxen, Muay Thai, MMA, BJJ](https://heycoachproduction.de/blog-kampfsportarten-vergleich.html) — mit wissenschaftlichen Quellen (PubMed, PMC), Kalorien, Muskelgruppen, Einstiegshürden
 - [Muay Thai vs Kickboxen — welcher Kampfsport passt zu dir?](https://heycoachproduction.de/blog-muay-thai-vs-kickboxen.html)
-- [Glory vs UFC — was wirklich der Unterschied ist](https://heycoachproduction.de/blog-glory-vs-ufc.html)
-- [Kickboxen zum Abnehmen: wie viele Kalorien wirklich](https://heycoachproduction.de/blog-kickboxen-abnehmen.html) — 500–900 kcal/Stunde, Nachbrenneffekt, Einsteigerplan
+- [Glory vs. UFC: Unterschied Kickboxen und MMA](https://heycoachproduction.de/blog-glory-vs-ufc.html) — GLORY ist Kickboxen im Ring, die UFC ist MMA im Octagon: Regeln, Training und Größe beider Ligen im Vergleich
+- [Kickboxen zum Abnehmen: wie viele Kalorien wirklich](https://heycoachproduction.de/blog-kickboxen-abnehmen.html) — grob 300 bis 1.000 kcal pro Stunde je nach Gewicht und Tempo, bei 70 kg rund 510 kcal; Nachbrenneffekt, Einsteigerplan
 - [Roundhouse-Kick in 4 Wochen lernen](https://heycoachproduction.de/blog-roundhouse-kick.html) — 4-Wochen-Plan, Drills, die drei häufigsten Anfängerfehler
-- [Wie Sport gegen chronischen Stress hilft](https://heycoachproduction.de/blog-sport-gegen-stress.html) — Wirkmechanismen, drei Routinen nach Feierabend
+- [Sport gegen Stress: was wirklich hilft](https://heycoachproduction.de/blog-sport-gegen-stress.html) — Wirkmechanismen, drei Routinen nach Feierabend
 
 ### Event-Berichte (datierte Stände)
 
