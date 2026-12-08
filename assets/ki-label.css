@@ -1,0 +1,73 @@
+/* KI-Kennzeichnung nach Art. 50 KI-VO (07.12.2026; Runde 8 am 08.12.2026: jeder Hinweis steht UNTER dem Bild, nichts liegt auf dem Bild)
+   .ki-cap         Bildunterschrift unter einem Bild (Klasse A/B/C)
+   .ki-cap--card   kurze Zeile direkt unter einem Kartenbild, vor dem Kartentitel
+                   (B „Mit KI bearbeitet“ · C „KI-Bild“ · A „KI-Symbolbild“)
+   .ki-cap--below  Zeile direkt unter einem Hero-/Spaltenbild
+   .ki-note        eine Erklärzeile unter Reihe/Raster
+   .ki-credit      Bildnachweis am Artikelende
+   .ki-foot        Hinweiszeile im Seitenfuß (Kurs-/Trainerseiten) */
+.ki-cap{display:block;margin:6px 0 0;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-style:normal;font-weight:500;font-size:12px;line-height:1.45;letter-spacing:.01em;color:#8590BC;text-align:inherit}
+figcaption .ki-cap{margin-top:4px}
+.ki-cap--center{text-align:center}
+
+/* Kartenzeile: eine Zeile, 17 px hoch, direkt unter dem Bild */
+.ki-cap--card{margin:8px 0 0;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+figcaption>.ki-cap--card{margin:0 0 3px;text-align:inherit}
+
+/* Startseite: Kurs-/Lektionsreihen (.hc-card), Physio-Reihe und Kurskatalog (.hc2-card) */
+.hc-card>.ki-cap--card,.hc2-card>.ki-cap--card{margin:8px 2px 0}
+.hc-card>.ki-cap--card+.hc-card-cap,.hc2-card>.ki-cap--card+.hc2-cap{padding-top:4px}
+/* gemischte Reihen: Karten ohne Hinweis bekommen denselben Abstand, damit die Titel auf einer Linie bleiben */
+.hc-track:has(>.hc-card>.ki-cap--card)>.hc-card:not(:has(>.ki-cap--card))>.hc-card-cap,
+:is(.hc-track,.kc-grid):has(>.hc2-card>.ki-cap--card)>.hc2-card:not(:has(>.ki-cap--card))>.hc2-cap{padding-top:29px}
+
+/* Kursseiten: «Weitere Kurse», Physio-Paket (.wk-card) */
+.wk-card>.ki-cap--card{margin:10px 24px 0}
+.wk-card>.ki-cap--card+.wk-body{padding-top:8px}
+:is(.wk-grid,.inc-grid):has(>.wk-card>.ki-cap--card)>.wk-card:not(:has(>.ki-cap--card))>.wk-body{padding-top:35px}
+
+/* «Was du lernen wirst» (.skill-card): Bild, Nummer und Titel in .skill-media, Hinweis darunter */
+.skill-card.skill-card--ki{aspect-ratio:auto!important;overflow:visible;border-radius:0;display:flex;flex-direction:column}
+.skill-card.skill-card--ki::after{content:none;display:none}
+.skill-card--ki>.skill-media{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden}
+.skill-card--ki>.skill-media>img{position:absolute;inset:0;width:100%;height:100%}
+.skill-card--ki>.skill-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(6,8,26,.85) 100%);pointer-events:none}
+.skill-card--ki>.ki-cap--card{margin:8px 2px 0}
+
+/* Startseite: Features und Blog-Leiste */
+.feature-card>.ki-cap--card{margin:10px 1.5rem 0}
+.feature-card>.ki-cap--card+.feature-text{padding-top:8px}
+.features-grid:has(>.feature-card>.ki-cap--card)>.feature-card:not(:has(>.ki-cap--card))>.feature-text{padding-top:35px}
+.hc-blogcard>.ki-cap--card{margin:10px 1.4rem 0}
+.hc-blogcard>.ki-cap--card+.hc-blogcard-body{padding-top:8px}
+.hc-blogstrip:has(>.hc-blogcard>.ki-cap--card)>.hc-blogcard:not(:has(>.ki-cap--card))>.hc-blogcard-body{padding-top:35px}
+
+/* Blog-Übersicht: Bildspalte = Bild + Hinweis */
+.article-media{min-width:0}
+.article-media>.ki-cap--card{margin:8px 2px 0}
+@media (max-width:768px){.article-media{order:-1}}
+
+/* Trainerseiten: Kurskarten */
+.course-card>.ki-cap--card{margin:10px 28px 0}
+.course-card>.ki-cap--card+.course-body{padding-top:10px}
+@media (max-width:600px){.course-card>.ki-cap--card{margin:10px 20px 0}}
+
+/* Fight-Cards (UFC-Vorschauen) */
+.fight>.ki-cap--card{margin:10px 1.6rem 0}
+.fight>.ki-cap--card+.fight-body{padding-top:10px}
+
+/* Kurs-Hero: Hinweis unter dem Foto, in der Fotospalte */
+.hero-photo.hero-photo--kicap{display:flex;flex-direction:column}
+.hero-photo.hero-photo--kicap>img{flex:1 1 auto;min-height:0;height:auto}
+.hero-photo.hero-photo--kicap::after{bottom:33px}
+.hero-photo--kicap>.ki-cap--below{position:relative;z-index:1;flex:0 0 auto;margin:0;padding:8px 24px;background:var(--bg,#06081A);line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:600px){.hero-photo--kicap>.ki-cap--below{padding:8px 20px}}
+
+/* Startseite «Partner»: Hinweis unter dem Foto */
+.partner-image.partner-image--kicap{overflow:visible;aspect-ratio:auto;border-radius:0}
+.partner-image.partner-image--kicap>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-xl)}
+.partner-image--kicap>.ki-cap--below{margin:0;padding:8px 2px 0;line-height:17px}
+
+.ki-note{display:block;margin:14px auto 0;max-width:1100px;padding:0 20px;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-style:normal;font-weight:400;font-size:12px;line-height:1.5;color:#8590BC;text-align:center}
+.ki-credit{margin:18px 0 0;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;font-style:normal;font-weight:400;font-size:12.5px;line-height:1.55;color:#8590BC}
+.ki-foot{margin:10px auto 0;font-size:12px;line-height:1.5;color:#8590BC}

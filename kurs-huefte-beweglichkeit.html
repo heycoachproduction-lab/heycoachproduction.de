@@ -685,6 +685,7 @@ footer a:hover { color: #fff; }
 <style data-hcmm-static>@media(max-width:860px){.nav-hamburger,#navHamburger,#hamburger{display:none!important}}</style>
 <style>/* 25.11 «So geht’s nach dem Kauf» im Preisblock */.buy-steps{margin-top:36px;padding:22px 24px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,0.02)}.pricing-included .buy-steps .buy-steps-title{font-family:'Outfit',sans-serif;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-hover);margin:0 0 16px}.buy-steps ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;counter-reset:bs}.buy-steps li{display:flex;gap:14px;align-items:flex-start;font-size:14px;line-height:1.6;color:var(--text2)}.buy-steps li::before{counter-increment:bs;content:counter(bs);flex:none;width:26px;height:26px;margin-top:-1px;border-radius:50%;border:1px solid rgba(184,124,26,0.45);color:var(--accent-hover);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}.buy-steps strong{color:#fff;font-weight:600}.buy-steps .nw{white-space:nowrap}.buy-steps a{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(212,160,64,0.4)}@media(max-width:600px){.buy-steps{margin-top:28px;padding:18px 18px 20px}}</style>
 <style>/* 25.11 Kontaktzeile unter dem Kaufbutton */.buy-contact{margin-top:14px;text-align:center;font-size:13px;line-height:1.6;color:var(--text3)}.buy-contact a{color:var(--text2);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,0.25);white-space:nowrap}.buy-contact a:hover{color:#fff}</style>
+    <link rel="stylesheet" href="assets/ki-label.css?v=20261208">
 </head>
     <body><!--email_off--><div class="hcmm-safe-spacer" aria-hidden="true"></div>
 
@@ -699,7 +700,7 @@ footer a:hover { color: #fff; }
 
         <!-- 1. HERO -->
         <section class="hero">
-            <div class="hero-photo"><img width="1479" height="1520" src="assets/img/new/elsa-hero-huefte.webp" srcset="assets/img/new/elsa-hero-huefte-800.webp 800w, assets/img/new/elsa-hero-huefte.webp 1479w" sizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high" alt="Elsa — Hüfte &amp; Beweglichkeit" style="object-position:center 30%"></div>
+            <div class="hero-photo hero-photo--kicap"><img width="1479" height="1520" src="assets/img/new/elsa-hero-huefte.webp" srcset="assets/img/new/elsa-hero-huefte-800.webp 800w, assets/img/new/elsa-hero-huefte.webp 1479w" sizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high" alt="Elsa — Hüfte &amp; Beweglichkeit" style="object-position:center 30%"><span class="ki-cap ki-cap--below">Echte Personen · Bild mit KI bearbeitet</span></div>
             <div class="hero-panel"><div class="hero-panel-inner">
                 <div class="hero-badge"><span></span>Physio-Training &middot; H&uuml;fte &middot; Alle Levels</div>
                 <h1 class="h1-long">H&uuml;fte &amp; <br><em>Beweglichkeit</em></h1>
@@ -761,24 +762,32 @@ footer a:hover { color: #fff; }
                 </div>
                 <div class="skills-grid" style="grid-template-columns:repeat(4,1fr)">
                     <div class="skill-card">
-                        <img width="720" height="960" src="assets/img/skills/elsa-huefte-1-2026-12-02g-w507.webp" alt="Elsa Durieux beugt sich mit gestreckten Beinen nach vorn, die H&auml;nde auf einem Block" loading="lazy" decoding="async">
-                        <div class="skill-num">1</div>
-                        <div class="skill-title">Vorbeugen: Zehen ber&uuml;hren</div>
+                        <div class="skill-media">
+                            <img width="720" height="960" src="assets/img/skills/elsa-huefte-1-2026-12-02g-w507.webp" alt="Elsa Durieux beugt sich mit gestreckten Beinen nach vorn, die H&auml;nde auf einem Block" loading="lazy" decoding="async">
+                            <div class="skill-num">1</div>
+                            <div class="skill-title">Vorbeugen: Zehen ber&uuml;hren</div>
+                        </div>
                     </div>
                     <div class="skill-card">
-                        <img width="720" height="960" src="assets/img/skills/elsa-huefte-2-2026-12-02g-w507.webp" alt="Elsa Durieux in einem tiefen Ausfallschritt auf der Matte, die H&auml;nde an der H&uuml;fte" loading="lazy" decoding="async">
-                        <div class="skill-num">2</div>
-                        <div class="skill-title">Aktive, bewegliche H&uuml;fte</div>
+                        <div class="skill-media">
+                            <img width="720" height="960" src="assets/img/skills/elsa-huefte-2-2026-12-02g-w507.webp" alt="Elsa Durieux in einem tiefen Ausfallschritt auf der Matte, die H&auml;nde an der H&uuml;fte" loading="lazy" decoding="async">
+                            <div class="skill-num">2</div>
+                            <div class="skill-title">Aktive, bewegliche H&uuml;fte</div>
+                        </div>
                     </div>
                     <div class="skill-card">
-                        <img width="720" height="960" src="assets/img/skills/elsa-huefte-3-2026-12-02g-w507.webp" alt="Elsa Durieux im langen Ausfallschritt Richtung Spagat, seitlich zur Kamera" loading="lazy" decoding="async">
-                        <div class="skill-num">3</div>
-                        <div class="skill-title">Richtung Spagat</div>
+                        <div class="skill-media">
+                            <img width="720" height="960" src="assets/img/skills/elsa-huefte-3-2026-12-02g-w507.webp" alt="Elsa Durieux im langen Ausfallschritt Richtung Spagat, seitlich zur Kamera" loading="lazy" decoding="async">
+                            <div class="skill-num">3</div>
+                            <div class="skill-title">Richtung Spagat</div>
+                        </div>
                     </div>
                     <div class="skill-card">
-                        <img width="720" height="960" src="assets/img/skills/elsa-huefte-4-lexar-2026-12-07-w507.webp" alt="Elsa Durieux l&auml;chelnd in der tiefen Hocke, die H&auml;nde vor der Brust" loading="lazy" decoding="async">
-                        <div class="skill-num">4</div>
-                        <div class="skill-title">Tiefe Hocke</div>
+                        <div class="skill-media">
+                            <img width="720" height="960" src="assets/img/skills/elsa-huefte-4-lexar-2026-12-07-w507.webp" alt="Elsa Durieux l&auml;chelnd in der tiefen Hocke, die H&auml;nde vor der Brust" loading="lazy" decoding="async">
+                            <div class="skill-num">4</div>
+                            <div class="skill-title">Tiefe Hocke</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1070,7 +1079,7 @@ footer a:hover { color: #fff; }
                 </div>
                 <div class="wk-grid">
                     <a href="kurs-physio-paket.html" class="wk-card">
-                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-paket-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-paket-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-paket-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="Physio-Paket mit Elsa" loading="lazy" decoding="async"></div>
+                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-paket-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-paket-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-paket-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="Physio-Paket mit Elsa" loading="lazy" decoding="async"></div><span class="ki-cap ki-cap--card">Mit KI bearbeitet</span>
                         <div class="wk-body">
                             <span class="wk-tag">Paket &middot; alle 5 Kurse</span>
                             <h3>Physio-Paket mit Elsa</h3>
@@ -1080,7 +1089,7 @@ footer a:hover { color: #fff; }
                         </div>
                     </a>
                     <a href="kurs-ruecken-reset.html" class="wk-card">
-                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-ruecken-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-ruecken-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-ruecken-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="11 Tage Rücken Fit" loading="lazy" decoding="async"></div>
+                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-ruecken-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-ruecken-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-ruecken-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="11 Tage Rücken Fit" loading="lazy" decoding="async"></div><span class="ki-cap ki-cap--card">Mit KI bearbeitet</span>
                         <div class="wk-body">
                             <span class="wk-tag">Physio-Training</span>
                             <h3>11&nbsp;Tage Rücken Fit</h3>
@@ -1090,7 +1099,7 @@ footer a:hover { color: #fff; }
                         </div>
                     </a>
                     <a href="kurs-knie.html" class="wk-card">
-                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-knie-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-knie-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-knie-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="Starke Knie" loading="lazy" decoding="async"></div>
+                        <div class="wk-img"><img width="1280" height="720" src="assets/img/new/elsa-knie-card-dunkel-2026-12-07.webp" srcset="assets/img/new/elsa-knie-card-dunkel-2026-12-07-720.webp 720w, assets/img/new/elsa-knie-card-dunkel-2026-12-07.webp 1280w" sizes="(max-width: 900px) 91vw, 333px" alt="Starke Knie" loading="lazy" decoding="async"></div><span class="ki-cap ki-cap--card">Mit KI bearbeitet</span>
                         <div class="wk-body">
                             <span class="wk-tag">Physio-Training</span>
                             <h3>Starke Knie</h3>
@@ -1100,6 +1109,7 @@ footer a:hover { color: #fff; }
                         </div>
                     </a>
                 </div>
+<p class="ki-note">Mit „KI“ markierte Bilder wurden mit KI erstellt oder bearbeitet. Personen auf Kursbildern sind echt.</p>
                 <p class="wk-more">Alle Kurse mit <a href="trainer-elsa.html">Elsa Durieux</a>: <a href="kurs-haltung.html">Aufrechte Haltung</a> &middot; <a href="kurs-nacken-schultern.html">Nacken &amp; Schultern</a> &middot; <a href="kurs-knie.html">Starke Knie</a> &middot; <a href="kurs-ruecken-reset.html">11&nbsp;Tage R&uuml;cken Fit</a></p>
             </div>
         </section>
@@ -1107,6 +1117,7 @@ footer a:hover { color: #fff; }
         <footer>
             <img width="145" height="89" src="images/logo-white.svg" alt="Hey Coach Production" style="height:28px;width:auto;" loading="lazy" decoding="async">
             <p>&copy; 2026 Hey Coach Production GmbH &middot; Kandelstr. 5, 79199&nbsp;Kirchzarten</p>
+            <p class="ki-foot">Enthält KI-generierte Elemente (Hintergründe). Personen sind echte Fotos.</p>
             <p style="margin-top:10px;">
                 <a href="impressum.html" style="margin:0 10px; font-size:13px;">Impressum</a>
                 <a href="datenschutz.html" style="margin:0 10px; font-size:13px;">Datenschutz</a>
