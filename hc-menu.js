@@ -17,13 +17,13 @@
 
   // Same link set as the desktop homepage nav, absolute so it works from any page.
   var LINKS = [
-    { label: 'Trainer',       href: 'index.html#trainer' },
+    { label: 'Trainer',       href: '/#trainer' },
     { label: 'Blog',          href: 'blog.html' },
     { label: 'Über uns',      href: 'ueber-uns.html' },
-    { label: 'Bewertungen',   href: 'index.html#bewertungen' },
-    { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Bewertungen',   href: '/#bewertungen' },
+    { label: 'Partner werden',href: '/#partner' },
     { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
-    { label: 'FAQ',           href: 'index.html#faq' }
+    { label: 'FAQ',           href: '/#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)
   var COURSES = [
@@ -35,7 +35,7 @@
     { label: '7-Tage-FitStart',        sub: 'der Einstieg',        href: 'kurs-fitstart.html' }
   ];
   var ALL = { label: 'Alle Kurse', href: 'kurse.html' };
-  var CTA = { label: 'Kurse entdecken', href: 'index.html#kurse' };
+  var CTA = { label: 'Kurse entdecken', href: '/#kurse' };
   var MAIL = 'heycoachproduction@gmail.com';
   var LOGIN = { label: 'Login für Teilnehmer', href: 'https://app.heycoachproduction.de/' };   // 25.11: für alle, die schon gekauft haben
 

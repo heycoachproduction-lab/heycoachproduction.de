@@ -42,6 +42,7 @@
       "url": "https://heycoachproduction.de/blog.html",
       "publisher": {
         "@type": "Organization",
+        "@id": "https://heycoachproduction.de/#organization",
         "name": "Hey Coach Production GmbH",
         "logo": "https://heycoachproduction.de/images/logo-white.svg"
       }
@@ -881,17 +882,17 @@
     <!-- NAV -->
     <nav class="nav" id="nav">
         <div class="container">
-            <a href="index.html" class="nav-logo"><img src="images/logo-white.svg" alt="Hey Coach Production" decoding="async"></a>
+            <a href="/" class="nav-logo"><img src="images/logo-white.svg" alt="Hey Coach Production" decoding="async"></a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#kurse">Kurse</a></li>
-                <li><a href="index.html#trainer">Trainer</a></li>
+                <li><a href="/#kurse">Kurse</a></li>
+                <li><a href="/#trainer">Trainer</a></li>
                 <li><a href="blog.html" class="active">Blog</a></li>
-                <li><a href="index.html#ueber-uns">&Uuml;ber uns</a></li>
-                <li><a href="index.html#bewertungen">Bewertungen</a></li>
-                <li><a href="index.html#partner">Partner werden</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="/#ueber-uns">&Uuml;ber uns</a></li>
+                <li><a href="/#bewertungen">Bewertungen</a></li>
+                <li><a href="/#partner">Partner werden</a></li>
+                <li><a href="/#faq">FAQ</a></li>
                 <li><a href="kurse.html?kursfinder=1" class="nav-kf" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Kursfinder</a></li>
-                <li><a href="index.html#kurse" class="nav-cta">Kurs starten</a></li>
+                <li><a href="/#kurse" class="nav-cta">Kurs starten</a></li>
             </ul>
             <button class="nav-hamburger" id="hamburger" aria-label="Menü">
                 <span></span><span></span><span></span>
@@ -903,7 +904,7 @@
     <section class="breadcrumb">
         <div class="container--narrow">
             <div class="breadcrumb-trail">
-                <a href="index.html">Start</a><span>&rsaquo;</span>Blog
+                <a href="/">Start</a><span>&rsaquo;</span>Blog
             </div>
         </div>
     </section>
@@ -927,6 +928,15 @@
     <!-- ARTICLE LIST -->
     <section class="article-list">
         <div class="container--narrow">
+
+            <!-- THEMEN (Ratgeber nach Thema, Textlinks) -->
+            <div class="blog-themen" style="margin:0 0 2.5rem;padding:1.25rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:0.95rem;line-height:1.75;color:var(--text-secondary);">
+                <p style="margin:0 0 0.6rem;font-family:'Syne',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);">Themen</p>
+                <p style="margin:0 0 0.45rem;"><strong style="color:#B87C1A;font-weight:600;">Technik:</strong> <a href="blog-muay-thai-techniken.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Muay Thai Techniken</a> · <a href="blog-low-kick.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Low Kick</a> · <a href="blog-roundhouse-kick.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Roundhouse Kick</a> · <a href="blog-schattenboxen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Schattenboxen</a> · <a href="blog-boxen-lernen-zuhause.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Boxen lernen zu Hause</a></p>
+                <p style="margin:0 0 0.45rem;"><strong style="color:#B87C1A;font-weight:600;">Regeln &amp; Ligen:</strong> <a href="blog-kickboxen-regeln.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kickboxen Regeln</a> · <a href="blog-k1-kickboxen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">K-1</a> · <a href="blog-gewichtsklassen-kampfsport.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Gewichtsklassen</a> · <a href="blog-glory-vs-ufc.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Glory vs. UFC</a> · <a href="blog-king-of-kings-kickboxen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">King of Kings</a> · <a href="blog-one-championship.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">ONE Championship</a> · <a href="blog-rodtang.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Rodtang</a> · <a href="blog-muay-thai-vs-kickboxen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Muay Thai vs. Kickboxen</a></p>
+                <p style="margin:0 0 0.45rem;"><strong style="color:#B87C1A;font-weight:600;">Einstieg &amp; Kosten:</strong> <a href="blog-kampfsportarten-vergleich.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kampfsportarten im Vergleich</a> · <a href="blog-was-kostet-kickboxen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Was kostet Kickboxen?</a> · <a href="blog-kickboxen-ausruestung.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kickboxen Ausrüstung</a> · <a href="blog-kickboxen-guertel.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kickboxen Gürtel</a> · <a href="blog-kickboxen-frauen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kickboxen für Frauen</a> · <a href="blog-kickboxen-selbstverteidigung.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Selbstverteidigung</a></p>
+                <p style="margin:0 0 0.45rem;"><strong style="color:#B87C1A;font-weight:600;">Training &amp; Gesundheit:</strong> <a href="blog-kickboxen-abnehmen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Kalorienverbrauch beim Kickboxen</a> · <a href="blog-uebertraining-erkennen.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Übertraining erkennen</a> · <a href="blog-sport-gegen-stress.html" style="color:var(--text-primary);text-decoration:underline;text-decoration-color:rgba(184,124,26,0.6);text-underline-offset:3px;">Sport gegen Stress</a></p>
+            </div>
 
             <!-- Article: Muay Thai Techniken: die acht Waffen, Teep und Clinch (2026-11-30) -->
             <article class="article" data-cat="technik">
@@ -1394,13 +1404,13 @@
                         <div class="article-meta">
                             <span>Technik &amp; Training</span>
                             <span class="dot"></span>
-                            <span class="read-time">14 Min Lesezeit</span>
+                            <span class="read-time">20 Min Lesezeit</span>
                         </div>
                         <h2 class="article-title">
-                            Kickboxen Gürtel: Reihenfolge, Farben und Prüfung erklärt
+                            Kickbox-Gürtel: Reihenfolge, Farben und Gürtelprüfung
                         </h2>
                         <p class="article-excerpt">
-                            Von Weiß bis Schwarz: Wartezeiten, Mindestalter, Prüfungsinhalte und Kosten bei WAKO, WKU, ISKA, ÖBFK und WAKO Schweiz, belegt aus den Ordnungen.
+                            Von Weiß bis Schwarz: Wartezeiten, Prüfungsinhalte und Kosten, ISKA und WAKO im Vergleich und ein 8-Wochen-Plan für die Vorbereitung, belegt aus den Ordnungen.
                         </p>
                         <div class="article-foot">
                             <span>5. Oktober 2026</span>
@@ -1630,13 +1640,13 @@
                         <div class="article-meta">
                             <span>Fitness &amp; Abnehmen</span>
                             <span class="dot"></span>
-                            <span class="read-time">7 Min Lesezeit</span>
+                            <span class="read-time">12 Min Lesezeit</span>
                         </div>
                         <h2 class="article-title">
-                            Kickboxen zum Abnehmen &mdash; wie viele Kalorien wirklich?
+                            Kalorienverbrauch beim Kickboxen: so viel pro Stunde
                         </h2>
                         <p class="article-excerpt">
-                            Wie viele Kalorien verbrennt Kickboxen pro Stunde? Realistisch 500&ndash;900 kcal plus Nachbrenneffekt. So f&auml;ngst du als Anf&auml;nger an &mdash; aus 20 Jahren Trainingshalle.
+                            Rund 300 bis 1.000 kcal pro Stunde, mit 70&nbsp;kg etwa 510&nbsp;kcal: Tabelle für 55 bis 100&nbsp;kg, Formel zum Selbstrechnen und der Vergleich mit Joggen und Boxen.
                         </p>
                         <div class="article-foot">
                             <span>2. Juni 2026</span>
@@ -1644,7 +1654,7 @@
                         <div class="article-arrow">&rarr;</div>
                     </div>
                     <div class="article-media"><div class="article-image" style="aspect-ratio:16/9;">
-                        <img src="images/blog-kickboxen-abnehmen-hero.webp" alt="Kickboxen zum Abnehmen &mdash; Kalorien und Anf&auml;nger-Einstieg, Hey Coach" loading="lazy" width="1600" height="904" decoding="async">
+                        <img src="images/blog-kickboxen-abnehmen-hero.webp" alt="Kalorienverbrauch beim Kickboxen: Training am Sandsack, Hey Coach" loading="lazy" width="1600" height="904" decoding="async">
                     </div><span class="ki-cap ki-cap--card">KI-Bild</span></div>
                 </a>
             </article>
@@ -1872,7 +1882,7 @@
                 <nav class="footer-col" aria-label="Unternehmen">
                     <h3>Unternehmen</h3>
                     <a href="ueber-uns.html">&Uuml;ber uns</a>
-                    <a href="index.html#trainer">Trainer</a>
+                    <a href="/#trainer">Trainer</a>
                     <a href="blog.html">Blog</a>
                     <a href="https://app.heycoachproduction.de/communities/groups/hey-coach-community/home" target="_blank" rel="noopener">Community</a>
                     <a href="https://app.heycoachproduction.de/">Login für Teilnehmer</a>
@@ -1905,7 +1915,7 @@
 
     <!-- Mobile Sticky CTA -->
     <div class="mobile-sticky-cta">
-        <a href="index.html#kurse" class="mobile-cta-btn">Kurs starten</a>
+        <a href="/#kurse" class="mobile-cta-btn">Kurs starten</a>
     </div>
 
     <script>
@@ -2003,13 +2013,13 @@
 
   // Same link set as the desktop homepage nav, absolute so it works from any page.
   var LINKS = [
-    { label: 'Trainer',       href: 'index.html#trainer' },
+    { label: 'Trainer',       href: '/#trainer' },
     { label: 'Blog',          href: 'blog.html' },
     { label: 'Über uns',      href: 'ueber-uns.html' },
-    { label: 'Bewertungen',   href: 'index.html#bewertungen' },
-    { label: 'Partner werden',href: 'index.html#partner' },
+    { label: 'Bewertungen',   href: '/#bewertungen' },
+    { label: 'Partner werden',href: '/#partner' },
     { label: 'Kursfinder',    href: 'kurse.html?kursfinder=1' },
-    { label: 'FAQ',           href: 'index.html#faq' }
+    { label: 'FAQ',           href: '/#faq' }
   ];
   // Schnellzugriff «Unsere Kurse»: die Kurse, die man heute kaufen kann (ohne Preise — die stehen mit MwSt.-Hinweis auf den Kursseiten)
   var COURSES = [
@@ -2021,7 +2031,7 @@
     { label: '7-Tage-FitStart',        sub: 'der Einstieg',        href: 'kurs-fitstart.html' }
   ];
   var ALL = { label: 'Alle Kurse', href: 'kurse.html' };
-  var CTA = { label: 'Kurse entdecken', href: 'index.html#kurse' };
+  var CTA = { label: 'Kurse entdecken', href: '/#kurse' };
   var MAIL = 'heycoachproduction@gmail.com';
   var LOGIN = { label: 'Login für Teilnehmer', href: 'https://app.heycoachproduction.de/' };   // 25.11: für alle, die schon gekauft haben
 
